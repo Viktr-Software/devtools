@@ -1,0 +1,2824 @@
+[
+  {
+    "title": "CONSTANTS",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Math Constants",
+        "icon": "fa-duotone fa-sigma",
+        "data": {
+          "id": "4b415aa5-349b-482a-b724-1aee4af53cde",
+          "type": "CONSTANTS",
+          "node": "MathConstantNode",
+          "description": "Provides common mathematical constants like Pi",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Provides a predefined mathematical constant.</div><h6>Settings</h6><ul><li><b>Value</b> - Select the constant to use.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Numeric value of the selected constant.</li></ul></div>"
+        }
+      },
+      {
+        "title": "GUID",
+        "icon": "fa-duotone fa-sigma",
+        "data": {
+          "id": "a7e42f0d-8f39-4f4d-b3d5-7c61c4d28e91",
+          "type": "CONSTANTS",
+          "node": "GuidConstantNode",
+          "description": "Provides a GUID value",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Generates a new globally unique identifier.</div><h6>Output</h6><ul><li><b>GUID</b> - Newly generated unique identifier.</li></ul></div>"
+        }
+      },
+      {
+        "title": "New List(Of String())",
+        "icon": "fa-duotone fa-sigma",
+        "data": {
+          "id": "4d43d4f8-ee95-4597-9b86-2a7634bae7b8",
+          "type": "CONSTANTS",
+          "node": "NewListOfStringArrayNode",
+          "description": "Creates a new empty list of string arrays for data storage.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Creates a new empty list of string arrays.</div><h6>Settings</h6><ul><li><b>Columns</b> - Number of columns for each row.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Empty list ready to receive rows.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Constant",
+        "icon": "fa-duotone fa-square-c",
+        "data": {
+          "id": "6f3f3f2a-ec1f-4f96-97cb-7a0cb4f7f4f1",
+          "type": "CONSTANTS",
+          "node": "ConstantNode",
+          "description": "Defines a named constant with a fixed value and data type.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Defines a constant value that cannot be changed during execution.</div><h6>Settings</h6><ul><li><b>Name</b> - Constant name.</li><li><b>Value</b> - Constant value.</li><li><b>Type</b> - Data type of the constant.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Constant value.</li></ul></div>"
+        }
+      }
+    ]
+  },
+  {
+    "title": "DATA",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Convert Text To List",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "e9f9a7b5-8e53-4f35-a1a7-2e83f8c4d9f1",
+          "type": "DATA",
+          "node": "ConvertTextToListNode",
+          "description": "Converts a text string into a List by splitting\nit using a specified delimiter.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Converts text into a list using a delimiter.</div><h6>Settings</h6><ul><li><b>Delimiter</b> - Character or text used to split values.</li></ul><h6>Output</h6><ul><li><b>List</b> - Generated list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "List Difference",
+        "icon": "fa-duotone fa-not-equal",
+        "data": {
+          "id": "b9a6f24d-2a8d-4d2c-8c9f-7a4b2f1e6c55",
+          "type": "DATA",
+          "node": "ListDifferenceNode",
+          "description": "Removes rows from List B where the value\nin Column B exists in Column A of List A.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Returns items from List B that do not exist in List A.</div><h6>Settings</h6><ul><li><b>Column A</b> - Comparison column in List A.</li><li><b>Column B</b> - Comparison column in List B.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Difference list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Convert List To Text",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "7d5e3a1b-4b9c-48f1-9b2a-8c7f6d4e2a11",
+          "type": "DATA",
+          "node": "ConvertListToTextNode",
+          "description": "Converts all rows from a List into a text string\nusing a specified delimiter.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Converts a list into a text string.</div><h6>Settings</h6><ul><li><b>Delimiter</b> - Text inserted between values.</li></ul><h6>Output</h6><ul><li><b>Text</b> - Generated string.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Remove Rows By Text Length",
+        "icon": "fa-duotone fa-filter-circle-xmark",
+        "data": {
+          "id": "c4f8a2d7-91b3-4e6f-8a5c-2d9e7b1f3a44",
+          "type": "DATA",
+          "node": "RemoveRowsByTextLengthNode",
+          "description": "Removes rows where the text length\nof a specified column is smaller than a given value.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Removes rows where text is shorter than a minimum length.</div><h6>Settings</h6><ul><li><b>Column</b> - Column to check.</li><li><b>Min Length</b> - Minimum allowed length.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Filtered list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "VAT Column",
+        "icon": "fa-duotone fa-percent",
+        "data": {
+          "id": "f4c7a9d2-6b81-4e5f-a3c8-9d72e4f1b6a5",
+          "type": "DATA",
+          "node": "VATColumnNode",
+          "description": "Adds or removes VAT from all values\nin a specified column.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Adds or removes VAT from values in a column.</div><h6>Settings</h6><ul><li><b>Column</b> - Target column.</li><li><b>VAT %</b> - VAT percentage.</li><li><b>Mode</b> - Add or Remove VAT.</li></ul><h6>Output</h6><ul><li><b>List</b> - Updated list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Contains Value",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "12cc436e-0c8b-47f5-955c-177f61c7b6c4",
+          "type": "DATA",
+          "node": "ContainsValueNode",
+          "description": "Checks if a specific value exists in a given column\nacross any row. Returns True if found",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Checks whether a value exists in a list.</div><h6>Inputs</h6><ul><li><b>Data</b> - Source list.</li><li><b>Value</b> - Value to search for.</li></ul><h6>Output</h6><ul><li><b>Found</b> - True if the value exists.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Ensure UTF-8 List",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "c86b3987-9e66-436d-87c2-d495b3996169",
+          "type": "DATA",
+          "node": "EnsureUtf8ListNode",
+          "description": "Receives a array",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Converts all text values in a list to UTF-8 encoding.</div><h6>Input</h6><ul><li><b>Data</b> - Source list.</li></ul><h6>Output</h6><ul><li><b>Result</b> - UTF-8 normalized list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Filter Rows By Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "1111e0e7-5731-4c2f-bf77-0c04936ebbfa",
+          "type": "DATA",
+          "node": "FilterRowsByColumnNode",
+          "description": "Filters the input list by checking a specific column\nagainst a condition or value. Only rows that match the\ncondition are included in the output.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Filters rows based on a column value.</div><h6>Settings</h6><ul><li><b>Column</b> - Column to evaluate.</li><li><b>Value</b> - Value to compare.</li><li><b>Op</b> - Comparison operator.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Matching rows.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Merge Arrays",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "6d2a0264-918f-4440-aee0-dd758e847a12",
+          "type": "DATA",
+          "node": "MergeArraysNode",
+          "description": "Merges two lists of rows (array) into a single list",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Combines two lists into a single list.</div><h6>Inputs</h6><ul><li><b>Array 1</b> - First list.</li><li><b>Array 2</b> - Second list.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Merged list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Add Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "d4814735-2f4a-4fbd-8c46-8581a70d199b",
+          "type": "DATA",
+          "node": "AddColumnNode",
+          "description": "Adds a new column to each row in the list with a fixed or\ncomputed value. Useful for tagging",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Adds a new column to every row in a list.</div><h6>Settings</h6><ul><li><b>Index</b> - Position where the column will be inserted. Use -1 to append.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Updated list with the new column.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Apply Formula to Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "d4b4ff48-1555-487b-8c8a-67ac6b7bf81a",
+          "type": "DATA",
+          "node": "ApplyFormulaToColumnNode",
+          "description": "Applies a custom formula to each value in a specific column.\nThe result can overwrite the original values or populate a\nnew column with the computed data.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Applies a formula to every value in a column.</div><h6>Settings</h6><ul><li><b>Column</b> - Column index.</li><li><b>Formula</b> - Formula using x as the current value.</li></ul><h6>Output</h6><ul><li><b>Result</b> - List with calculated values.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Average Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "92288a32-5e4b-4bec-9620-f4ea4c5eafa7",
+          "type": "DATA",
+          "node": "AverageColumnNode",
+          "description": "Calculates the average value of all column.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Calculates the average value of a column.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column to analyze.</li></ul><h6>Output</h6><ul><li><b>Average</b> - Calculated average value.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Column Statistics",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "0881ecd1-4222-443e-bf70-51f47aef3baf",
+          "type": "DATA",
+          "node": "ColumnStatisticsNode",
+          "description": "Generates basic statistics (Min,Max, Avg, etc)",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Calculates statistics for a numeric column.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column to analyze.</li></ul><h6>Outputs</h6><ul><li><b>Average</b>, <b>Minimum</b>, <b>Maximum</b>, <b>Sum</b> and <b>Count</b>.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Compare 2 Columns",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "c719a351-6fac-4ab6-a90c-9c102e9a9794",
+          "type": "DATA",
+          "node": "Compare2ColumnsNode",
+          "description": "Compares the values of two columns in each row.\nReturns a list indicating whether the values are\nequal or not for each row.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Filters rows by comparing two columns.</div><h6>Settings</h6><ul><li><b>Left Column</b> - First column.</li><li><b>Right Column</b> - Second column.</li><li><b>Condition</b> - Comparison operator.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Rows matching the condition.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Find Duplicates On Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "809df106-0899-4984-8d73-c9efefcec692",
+          "type": "DATA",
+          "node": "FindDuplicatesOnColumnNode",
+          "description": "Searches for duplicate values in a specific column.\nReturns only the rows that contain repeated values in\nthat column.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Finds duplicate rows based on a specific column.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column used for duplicate detection.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Duplicate rows.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Merge 2 Columns",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "dd57ddd9-f43c-4d88-962f-46dfc20252a5",
+          "type": "DATA",
+          "node": "Merge2ColumnsNode",
+          "description": "Combines the values of two columns into one",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Combines two columns into a single value.</div><h6>Settings</h6><ul><li><b>Left Column</b> - First column.</li><li><b>Right Column</b> - Second column.</li><li><b>Separator</b> - Text placed between values.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Updated list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Minimum and Maximum",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "67874fe2-f2c5-439f-ac57-3d5754a7809f",
+          "type": "DATA",
+          "node": "MinimumAndMaximumNode",
+          "description": "Finds the minimum and maximum numeric values in a\nspecific column. Returns both values as a result.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Calculates the minimum and maximum values of a column.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column to analyze.</li></ul><h6>Outputs</h6><ul><li><b>Minimum</b> - Lowest value.</li><li><b>Maximum</b> - Highest value.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Normalize Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "9df8ecc4-38df-4127-b1db-426f59589b39",
+          "type": "DATA",
+          "node": "NormalizeColumnNode",
+          "description": "Cleans and standardizes the text in a specific column by\ntrimming",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Normalizes numeric values in a column.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column to normalize.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Updated list with normalized values.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Price Calculation",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "30d6c323-22d6-47ac-a34d-f6e2a2dae61f",
+          "type": "DATA",
+          "node": "PriceCalculationNode",
+          "description": "Updates the specified column of each row with a new price",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Calculates selling prices using margins, fees and tax settings.</div><h6>Settings</h6><ul><li><b>Column</b> - Source price column.</li><li><b>Margins</b> - Home and marketplace margins.</li><li><b>IVA</b> - Tax multiplier.</li></ul><h6>Output</h6><ul><li><b>Updated List</b> - List with calculated prices.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Remove Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "3b658888-ff42-4586-8ef3-4c8cdc1e0cf9",
+          "type": "DATA",
+          "node": "RemoveColumnNode",
+          "description": "Removes the specified column from each row in a list of string arrays.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Removes a column from all rows in a list.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column to remove.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Updated list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Replace in Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "b294ec96-7d1f-4b41-a729-708a67f59346",
+          "type": "DATA",
+          "node": "ReplaceInColumnNode",
+          "description": "Replaces specific values or patterns in a given column\nwith new content. Useful for cleaning",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Replaces text within a specific column.</div><h6>Settings</h6><ul><li><b>Find</b> - Text to search for.</li><li><b>Replace</b> - Replacement text.</li><li><b>Column Index</b> - Target column.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Updated list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Round Up Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "2f436266-618b-4154-84fa-3788179f66b0",
+          "type": "DATA",
+          "node": "RoundUpColumnNode",
+          "description": "Rounds up all numeric values in the specified column to the nearest integer.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Rounds numeric values up in a column.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column to process.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Updated list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Select Columns",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "ab59c1d1-5639-4b00-8f5a-2575982a6352",
+          "type": "DATA",
+          "node": "SelectColumnsNode",
+          "description": "Creates a new list by selecting specific columns\nfrom the input data. Allows you to rearrange or\nreduce the data to only the needed fields.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Keeps only the selected columns.</div><h6>Settings</h6><ul><li><b>Columns</b> - Comma-separated column indexes.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Reduced list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Remove Columns",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "7f8c9d9e-5c7e-4b1a-90f4-c3c71b3e9f41",
+          "type": "DATA",
+          "node": "RemoveColumnsNode",
+          "description": "Removes one or more columns from a list using column indexes.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Removes specific columns from a list.</div><h6>Settings</h6><ul><li><b>Columns</b> - Comma-separated column indexes.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Updated list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Sort Rows By Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "9b2b9f23-9420-4c0c-9a1e-15d676870f99",
+          "type": "DATA",
+          "node": "SortRowsByColumnNode",
+          "description": "Sorts the list of rows based on the values in a specific\ncolumn",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Sorts rows using a column value.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column used for sorting.</li><li><b>Order</b> - Ascending or descending.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Sorted list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Split Column by Delimiter",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "a7091850-9a78-4369-8956-2bbe73f2fc70",
+          "type": "DATA",
+          "node": "SplitColumnByDelimiterNode",
+          "description": "Splits the contents of a column using a specified delimiter\nand expands each row accordingly. Useful for separating\ncombined values into multiple fields.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Splits a column into multiple columns using a delimiter.</div><h6>Settings</h6><ul><li><b>Delimiter</b> - Split character or text.</li><li><b>Column Index</b> - Column to split.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Updated list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Standard Deviation",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "20350e31-5537-4813-9a9c-045848f0af68",
+          "type": "DATA",
+          "node": "StandardDeviationNode",
+          "description": "Calculates the standard deviation of all numeric values in a\nspecific column. Useful for measuring the variation or\ndispersion in the data.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Calculates the standard deviation of a numeric column.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column to analyze.</li></ul><h6>Output</h6><ul><li><b>Std Dev</b> - Standard deviation value.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Sum Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "27aebf23-0da2-4cde-9f03-067599455983",
+          "type": "DATA",
+          "node": "SumColumnNode",
+          "description": "Calculates the total sum of all numeric values in\na specific column. Ignores any non-numeric or empty\nentries.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Calculates the sum of all values in a column.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column to sum.</li></ul><h6>Output</h6><ul><li><b>Sum</b> - Total value.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Transform Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "6c39f1e8-a55e-4cc2-b8ec-8880f924b935",
+          "type": "DATA",
+          "node": "TransformColumnNode",
+          "description": "Applies a transformation to each value in a specific\ncolumn using a custom formula. The result replaces\nthe original value or populates a new column.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Transforms values in a column using a custom expression.</div><h6>Settings</h6><ul><li><b>Column</b> - Target column.</li><li><b>Code</b> - Expression using the variable value.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Updated list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Truncate Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "fb0a1d60-8b86-40cd-a99c-ed09b6850617",
+          "type": "DATA",
+          "node": "TruncateColumnNode",
+          "description": "Removes excess characters from each value in a specified column",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Limits text length in a column.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column to process.</li><li><b>Length</b> - Maximum text length.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Updated list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Unique From Column",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "944b7037-d003-4997-ae27-1e15a9dba4fd",
+          "type": "DATA",
+          "node": "UniqueFromColumnNode",
+          "description": "Extracts all unique (non-duplicate values from a specific\ncolumn. Returns a list with only distinct entries.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Returns unique values from a column.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Source column.</li></ul><h6>Output</h6><ul><li><b>Result</b> - List containing unique values.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Value Frequency",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "a7025185-2170-4935-a9b0-6ac871eddc86",
+          "type": "DATA",
+          "node": "ValueFrequencyNode",
+          "description": "Counts how many times each unique value appears in a specific\ncolumn. Returns a list of values with their corresponding frequency.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Counts how many times each value appears in a column.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Column to analyze.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Values and their frequencies.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Add Header",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "0acbe5a7-940a-4f55-b208-68b6f3b9e0fd",
+          "type": "DATA",
+          "node": "AddHeaderNode",
+          "description": "Adds a header line to the beginning of a text or data block.\nMake sure you remove the old one first.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Adds a header row to a list.</div><h6>Inputs</h6><ul><li><b>List</b> - Source data.</li><li><b>Header Data</b> - Optional header row.</li></ul><h6>Output</h6><ul><li><b>Result</b> - List including the header row.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Remove Header",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "41eb8c48-cefd-4104-bb82-8a68551af8fe",
+          "type": "DATA",
+          "node": "RemoveHeaderNode",
+          "description": "Removes the header line from the beginning of a text or data block.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Removes the first row of a list.</div><h6>Input</h6><ul><li><b>Data</b> - Source list.</li></ul><h6>Output</h6><ul><li><b>Result</b> - List without the header row.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Add Row",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "46c6e29d-635a-4ba0-95e2-bbefaf14c072",
+          "type": "DATA",
+          "node": "AddRowNode",
+          "description": "Appends a new row to the existing list with custom values.\nUseful for manually injecting data or padding the dataset.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Adds a new row to a list.</div><h6>Inputs</h6><ul><li><b>List</b> - Source data.</li><li><b>Row</b> - Row values separated by semicolons.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Updated list with the new row.</li></ul></div>"
+        }
+      },
+      {
+        "title": "CSV - Count Rows",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "528385d9-3f05-4db9-8989-f1c46d10723e",
+          "type": "DATA",
+          "node": "CountRowsNode",
+          "description": "Counts the total number of rows in the input list.\nUseful for validations",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Counts the number of rows in a list.</div><h6>Input</h6><ul><li><b>Data</b> - Source list.</li></ul><h6>Output</h6><ul><li><b>Count</b> - Total number of rows.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Find Row By Value",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "7913542b-541b-4a86-adfe-64b04d798606",
+          "type": "DATA",
+          "node": "FindRowByValueNode",
+          "description": "Searches for the first row where a specific column\nmatches a given value. Returns that single row",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Finds the first row containing a specific value.</div><h6>Settings</h6><ul><li><b>Value</b> - Value to search for.</li><li><b>Column</b> - Column to search in.</li></ul><h6>Output</h6><ul><li><b>Row</b> - Matching row.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Get Data on Index in Row",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "a59955b8-fcb4-4cd1-9e90-1b1db2d05948",
+          "type": "DATA",
+          "node": "GetDataOnIndexInRow",
+          "description": "Retrieves the value from a specific column index within\na single row. Useful for extracting a field from a\npreviously selected row.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Retrieves a value from a row using its column index.</div><h6>Settings</h6><ul><li><b>Column Index</b> - Position of the value to extract.</li></ul><h6>Output</h6><ul><li><b>Value</b> - Extracted cell value.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Remove Rows By Value",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "45277971-6968-41bd-b065-a587b52c5224",
+          "type": "DATA",
+          "node": "RemoveRowsByValueNode",
+          "description": "Removes rows from a Data List where the specified\ncolumn contains the given value",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Removes rows matching a specific value.</div><h6>Settings</h6><ul><li><b>Value</b> - Value to remove.</li><li><b>Column Index</b> - Column to check.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Filtered list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Sample List",
+        "icon": "fa-duotone fa-table-columns",
+        "data": {
+          "id": "7bbe4fdf-3b47-4fff-8b46-6d6bb4f1d517",
+          "type": "DATA",
+          "node": "SampleListNode",
+          "description": "Returns the first 15 rows from the input list of string arrays.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Returns a sample of rows from a list.</div><h6>Input</h6><ul><li><b>Data</b> - Source list.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Sampled rows.</li></ul></div>"
+        }
+      }
+    ]
+  },
+  {
+    "title": "DATABASE",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Check DB Connection",
+        "icon": "fa-duotone fa-database",
+        "data": {
+          "id": "4a3ece98-a236-401c-9a63-41059be9b05f",
+          "type": "DATABASE",
+          "node": "CheckDatabaseConnectionNode",
+          "description": "Checks the availability and status of the database connection.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Tests whether a database connection is valid.</div><h6>Outputs</h6><ul><li><b>Connected</b> - True if the connection succeeds.</li><li><b>Error</b> - Connection error message.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Set Connection Timeout",
+        "icon": "fa-duotone fa-stopwatch",
+        "data": {
+          "id": "b42d6f8c-91d4-4f6e-a8d1-5f3e7c9b2a11",
+          "type": "DATABASE",
+          "node": "SetDatabaseTimeoutNode",
+          "description": "Sets the database connection timeout\nused by OpenDatabase().",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Sets the database connection timeout.</div><h6>Settings</h6><ul><li><b>Seconds</b> - Maximum time to wait for a response.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Database Connection",
+        "icon": "fa-duotone fa-database",
+        "data": {
+          "id": "1e1593b9-d8a3-4a65-a9db-6db20ef27e3d",
+          "type": "DATABASE",
+          "node": "DatabaseConnectionNode",
+          "description": "Establishes a connection to a database using\nprovided credentials and connection settings.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Creates a connection to a database.</div><h6>Settings</h6><ul><li><b>Database</b> - Database to connect to.</li></ul><h6>Output</h6><ul><li><b>Connection</b> - Database connection object.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Table Count Rows",
+        "icon": "fa-duotone fa-database",
+        "data": {
+          "id": "e0be3ea6-6c8c-4d9a-9e8f-15f6058bd20d",
+          "type": "DATABASE",
+          "node": "TableCountRowsNode",
+          "description": "Counts the number of rows in a specified\ndatabase table or dataset.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Counts the number of rows in a database table.</div><h6>Settings</h6><ul><li><b>Table</b> - Table name.</li></ul><h6>Output</h6><ul><li><b>Count</b> - Number of rows.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Validate DB Connection",
+        "icon": "fa-duotone fa-database",
+        "data": {
+          "id": "97c72298-dd7d-4b56-a4f6-620212afff7e",
+          "type": "DATABASE",
+          "node": "ValidateConnectionNode",
+          "description": "Validates database connection credentials and configuration.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Validates a database connection before use.</div><h6>Input</h6><ul><li><b>Connection</b> - Database connection.</li></ul><h6>Output</h6><ul><li><b>Connection</b> - Validated connection.</li></ul></div>"
+        }
+      }
+    ]
+  },
+  {
+    "title": "FILE_SYSTEM",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Create Directory",
+        "icon": "fa-duotone fa-folder-plus",
+        "data": {
+          "id": "4b6eed40-c9da-4e6d-b483-e798cc4a0389",
+          "type": "FILE_SYSTEM",
+          "node": "CreateDirectoriesNode",
+          "description": "Creates a new directory at the specified path if it\ndoes not already exist. Useful for preparing folders\nbefore saving files.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Creates a directory and any missing parent directories.</div><h6>Settings</h6><ul><li><b>Directory</b> - Path to create.</li></ul><h6>Output</h6><ul><li><b>Success</b> - True if the directory exists after execution.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Delete Directory",
+        "icon": "fa-duotone fa-folder-minus",
+        "data": {
+          "id": "aeed5625-d3c8-473a-8d8b-7b70aeb5e28f",
+          "type": "FILE_SYSTEM",
+          "node": "DeleteDirectoryNode",
+          "description": "Deletes a directory and all its contents from the specified path.\nUseful for removing folders during cleanup or reset operations.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Deletes a directory.</div><h6>Input</h6><ul><li><b>Path</b> - Directory path.</li></ul><h6>Output</h6><ul><li><b>Success</b> - True if the directory was removed.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Directory Exists",
+        "icon": "fa-duotone fa-folder-magnifying-glass",
+        "data": {
+          "id": "5b0245ab-7ba4-4aea-8dc3-e73b94b365a1",
+          "type": "FILE_SYSTEM",
+          "node": "DirectoryExistsNode",
+          "description": "Checks whether a folder exists at the specified path.\nReturns True if the folder is found",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Checks whether a directory exists.</div><h6>Settings</h6><ul><li><b>Directory</b> - Directory path.</li></ul><h6>Output</h6><ul><li><b>Exists</b> - True if the directory exists.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Folder Scanner",
+        "icon": "fa-duotone fa-folder-magnifying-glass",
+        "data": {
+          "id": "b6d1d8a1-81bc-4bfc-a5e4-b8cc82475b53",
+          "type": "FILE_SYSTEM",
+          "node": "FolderScannerNode",
+          "description": "Scans a folder and returns a list of file paths\nit contains. Can be used to retrieve all files\nfrom a directory for batch processing.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Scans folders and returns matching files or directories.</div><h6>Settings</h6><ul><li><b>Folder</b> - Starting path.</li><li><b>Filter</b> - Search pattern.</li><li><b>Recursive</b> - Include subfolders.</li></ul><h6>Outputs</h6><ul><li><b>Files</b> - Matching items.</li><li><b>Count</b> - Number found.</li></ul></div>"
+        }
+      },
+      {
+        "title": "List Folders",
+        "icon": "fa-duotone fa-folder-tree",
+        "data": {
+          "id": "f2b0494a-a6fe-49bf-93da-f9afce8f570d",
+          "type": "FILE_SYSTEM",
+          "node": "ListFoldersNode",
+          "description": "Scans a directory and returns a list of all subfolders it contains.\nIgnores files and focuses only on folder names.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Lists subfolders from a folder.</div><h6>Settings</h6><ul><li><b>Folder</b> - Folder to scan.</li></ul><h6>Outputs</h6><ul><li><b>Folders</b> - Matching folders.</li><li><b>Count</b> - Number of folders.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Copy EAN Image",
+        "icon": "fa-duotone fa-copy",
+        "data": {
+          "id": "7374bc7b-02a8-4789-946d-2a6c3c6a1e09",
+          "type": "FILE_SYSTEM",
+          "node": "CopyEANImageNode",
+          "description": "Copies 1.jpg as EAN.jpg in each folder if the barcode can be built from the path.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Copies product images using EAN information from a list.</div><h6>Settings</h6><ul><li><b>URL Column</b> - Column containing image URLs.</li></ul><h6>Output</h6><ul><li><b>Success</b> - True if the operation completed successfully.</li></ul></div>"
+        }
+      },
+      {
+        "title": "EAN to Folder",
+        "icon": "fa-duotone fa-folder-gear",
+        "data": {
+          "id": "d9218663-1fab-460c-a2ed-64b794e37fc0",
+          "type": "FILE_SYSTEM",
+          "node": "EANToFolderNode",
+          "description": "Generates a folder path based on an EAN-13 code by\nsplitting the digits into structured subfolders.\nUseful for organizing product data hierarchically.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Converts an EAN code into its storage folder path.</div><h6>Input</h6><ul><li><b>EAN</b> - Product EAN code.</li></ul><h6>Output</h6><ul><li><b>Folder</b> - Generated folder path.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Get EAN Tree List",
+        "icon": "fa-duotone fa-folder-tree",
+        "data": {
+          "id": "801151f6-4feb-4b1c-b561-c7837f8b1516",
+          "type": "FILE_SYSTEM",
+          "node": "GetEANTreeListNode",
+          "description": "Recursively collects all nested folders under a numeric EAN directory tree.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Retrieves all EAN folders from the storage tree.</div><h6>Output</h6><ul><li><b>EAN List</b> - List of available EANs.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Export CSV",
+        "icon": "fa-duotone fa-file-export",
+        "data": {
+          "id": "770f6651-e2f8-4302-bd1d-c3f71e7bf158",
+          "type": "FILE_SYSTEM",
+          "node": "CSVFileWriteNode",
+          "description": "Saves the input list of data rows into a CSV file at\nthe specified path. Overwrites the file if it already\nexists.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Exports a list to a CSV file.</div><h6>Input</h6><ul><li><b>List</b> - Data to export.</li></ul><h6>Output</h6><ul><li><b>Success</b> - True if the file was written successfully.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Read CSV",
+        "icon": "fa-duotone fa-file-import",
+        "data": {
+          "id": "f21ee3c5-2ecf-4356-9090-caf20ea83544",
+          "type": "FILE_SYSTEM",
+          "node": "ReadCSVNode",
+          "description": "Reads the contents of a CSV file and outputs\nthe data as a list of string arrays",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Reads a CSV file into a list.</div><h6>Settings</h6><ul><li><b>File</b> - CSV file to read.</li><li><b>Delimiter</b> - Column separator.</li></ul><h6>Outputs</h6><ul><li><b>List</b> - CSV data.</li><li><b>Rows</b> - Row count.</li><li><b>Columns</b> - Column count.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Copy File",
+        "icon": "fa-duotone fa-copy",
+        "data": {
+          "id": "15e2a939-ff5e-4a6f-8b2e-874e3962c918",
+          "type": "FILE_SYSTEM",
+          "node": "CopyFileNode",
+          "description": "Copies a file from a source path to a destination path.\nCan overwrite the target file if specified.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Copies a file from one location to another.</div><h6>Inputs</h6><ul><li><b>Source</b> - Original file path.</li><li><b>Destination</b> - Target file path.</li></ul><h6>Output</h6><ul><li><b>Success</b> - True if the file was copied.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Delete File",
+        "icon": "fa-duotone fa-trash",
+        "data": {
+          "id": "a69534f7-f5c8-4c9b-9b3e-1d9a7e8ba9cb",
+          "type": "FILE_SYSTEM",
+          "node": "DeleteFileNode",
+          "description": "Deletes a file at the specified path if it exists.\nUseful for cleanup operations or managing temporary\nfiles.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Deletes a file from disk.</div><h6>Settings</h6><ul><li><b>File</b> - File path.</li></ul><h6>Output</h6><ul><li><b>Success</b> - True if the file was removed.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Extract File Path",
+        "icon": "fa-duotone fa-route",
+        "data": {
+          "id": "79ea7ca7-dba0-451c-b2c3-fae9ea56aee4",
+          "type": "FILE_SYSTEM",
+          "node": "ExtractFilePathComponentsNode",
+          "description": "Scans a directory and returns a list of all files it contains.\nIgnores folders and outputs only file paths.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Extracts path information from a filename.</div><h6>Outputs</h6><ul><li><b>Path</b> - Directory path.</li><li><b>Directories</b> - Individual directory names.</li></ul></div>"
+        }
+      },
+      {
+        "title": "File Exists",
+        "icon": "fa-duotone fa-file",
+        "data": {
+          "id": "f251fb93-e79c-427b-a945-33a11e1f9737",
+          "type": "FILE_SYSTEM",
+          "node": "FileExistsNode",
+          "description": "Checks whether a file exists at the specified path.\nReturns True if the file is found",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Checks whether a file exists.</div><h6>Settings</h6><ul><li><b>File</b> - File path.</li></ul><h6>Output</h6><ul><li><b>Exists</b> - True if the file exists.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Get File Size",
+        "icon": "fa-duotone fa-arrow-up-right-and-arrow-down-left-from-center",
+        "data": {
+          "id": "4d9a7116-a2b8-4c76-ac3f-d7d9483c3dd9",
+          "type": "FILE_SYSTEM",
+          "node": "GetFileSizeNode",
+          "description": "Retrieves the size of a specified file in bytes.\nUseful for validating file limits or displaying file information.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Returns the size of a file.</div><h6>Settings</h6><ul><li><b>File</b> - File path.</li></ul><h6>Output</h6><ul><li><b>Size</b> - File size in bytes.</li></ul></div>"
+        }
+      },
+      {
+        "title": "List Files",
+        "icon": "fa-duotone fa-list",
+        "data": {
+          "id": "4633a376-6616-4391-a193-cccd6c99ab5b",
+          "type": "FILE_SYSTEM",
+          "node": "ListFilesNode",
+          "description": "Lists only the files from a specified directory",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Lists files from a folder.</div><h6>Settings</h6><ul><li><b>Folder</b> - Folder to scan.</li><li><b>Filter</b> - File pattern.</li></ul><h6>Outputs</h6><ul><li><b>Files</b> - Matching files.</li><li><b>Count</b> - Number of files.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Move File",
+        "icon": "fa-duotone fa-angle-right",
+        "data": {
+          "id": "170f8d43-71e6-4bbf-8039-f2284b25398c",
+          "type": "FILE_SYSTEM",
+          "node": "MoveFileNode",
+          "description": "Moves a file from the source path to the destination path.\nOverwrites the target file if it already exists.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Moves a file to a new location.</div><h6>Inputs</h6><ul><li><b>Source</b> - Original file.</li><li><b>Destination</b> - New location.</li></ul><h6>Output</h6><ul><li><b>Success</b> - True if the move succeeded.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Read File Metadata",
+        "icon": "fa-duotone fa-binary",
+        "data": {
+          "id": "2d2540dd-25d4-48ca-85d1-acb1f9f23638",
+          "type": "FILE_SYSTEM",
+          "node": "ReadFileMetadataNode",
+          "description": "Retrieves metadata from a specified file",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Reads metadata from a file.</div><h6>Outputs</h6><ul><li><b>Size</b> - File size.</li><li><b>Created</b> - Creation date.</li><li><b>Modified</b> - Last modification date.</li><li><b>Extension</b> - File extension.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Read Text File",
+        "icon": "fa-duotone fa-file-lines",
+        "data": {
+          "id": "c54fbe07-64e4-42f5-b621-668c71e439a1",
+          "type": "FILE_SYSTEM",
+          "node": "ReadTextFileNode",
+          "description": "Reads the entire content of a text file and outputs it\nas a single string. Useful for importing raw text data.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Reads the contents of a text file.</div><h6>Settings</h6><ul><li><b>File</b> - File to read.</li></ul><h6>Outputs</h6><ul><li><b>Text</b> - Full file content.</li><li><b>Lines</b> - File split into lines.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Write Text File",
+        "icon": "fa-duotone fa-file-lines",
+        "data": {
+          "id": "a0a69850-569f-41a5-ae5a-b3b7b48295ea",
+          "type": "FILE_SYSTEM",
+          "node": "WriteTextFileNode",
+          "description": "Writes a string of text to a file at the specified path.\nOverwrites the file if it exists",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Writes content to a text file.</div><h6>Inputs</h6><ul><li><b>Content</b> - Data to write.</li><li><b>File</b> - Destination file.</li></ul><h6>Output</h6><ul><li><b>Success</b> - True if the file was written.</li></ul></div>"
+        }
+      }
+    ]
+  },
+  {
+    "title": "IO",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Date Picker",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "c40a1a13-5b1c-4903-a3a6-8c03dbe515a1",
+          "type": "IO",
+          "node": "DatePickerNode",
+          "description": "Displays a date picker dialog and returns the selected date.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Allows the user to select a date.</div><h6>Output</h6><ul><li><b>Date</b> - Selected date.</li></ul></div>"
+        }
+      },
+      {
+        "title": "DateTime Picker",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "11f7fe01-567f-4bb3-8f82-2b13796dfdb8",
+          "type": "IO",
+          "node": "DateTimePickerNode",
+          "description": "Displays a date and time picker dialog and returns the selected value.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Allows the user to select a date and time.</div><h6>Output</h6><ul><li><b>DateTime</b> - Selected date and time.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Delay",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "a6e30e4f-bd16-4626-951d-42baaa9f158b",
+          "type": "IO",
+          "node": "DelayNode",
+          "description": "Pauses the execution for the specified\namount of time in milliseconds.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Pauses execution for a specified duration.</div><h6>Settings</h6><ul><li><b>Milliseconds</b> - Delay duration.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Time Picker",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "3345e1cd-28d1-46ec-bfbe-b93acd2c0ef3",
+          "type": "IO",
+          "node": "TimePickerNode",
+          "description": "Displays a time picker dialog and returns the selected time.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Allows the user to select a time.</div><h6>Output</h6><ul><li><b>Time</b> - Selected time.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Confirmation Dialog",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "464efaca-14f7-4c8a-a1d0-c40e8b9a19f7",
+          "type": "IO",
+          "node": "ConfirmationDialogNode",
+          "description": "Displays a confirmation dialog and\nreturns True if the user selects Yes.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Displays a confirmation dialog and returns the user's choice.</div><h6>Output</h6><ul><li><b>Result</b> - True for Yes, False for No.</li></ul></div>"
+        }
+      },
+      {
+        "title": "InputBox",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "e5c9d44a-733b-40ab-bdaf-8b68c2fe4ebe",
+          "type": "IO",
+          "node": "InputBoxNode",
+          "description": "Displays a prompt dialog and\nreturns the text entered by the user.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Prompts the user to enter a value.</div><h6>Output</h6><ul><li><b>Value</b> - User input.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Message Box (Bool)",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "cd63e1e2-46e9-4ff7-b385-ff6a95f22f57",
+          "type": "IO",
+          "node": "MessageBoxBooleanNode",
+          "description": "Displays a message box based on a Boolean input\nvalue. If the value is True",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Displays one of two messages based on a Boolean value.</div><h6>Input</h6><ul><li><b>Value</b> - Boolean condition.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Message Box",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "44a5d1a3-a3ad-4a45-b767-ee278c653a18",
+          "type": "IO",
+          "node": "MessageBoxNode",
+          "description": "Displays a message box with the\nspecified text and style.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Displays a message dialog.</div><h6>Settings</h6><ul><li><b>Title</b> - Window title.</li><li><b>Message</b> - Text to display.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Echo Formatted List",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "b6125b9e-ef94-482e-8d29-18da3cd45843",
+          "type": "IO",
+          "node": "EchoListFormattedNode",
+          "description": "Displays a list of string arrays formatted into aligned columns for easy reading.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Displays a list as a formatted table.</div><h6>Settings</h6><ul><li><b>Max Width</b> - Maximum column width.</li><li><b>Headers</b> - Show header row.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Button",
+        "icon": "fa-duotone fa-rectangle-list",
+        "data": {
+          "id": "6d8f2b6c-c0f5-4f87-a93a-1f4d2c6e8b71",
+          "type": "IO",
+          "node": "ButtonNode",
+          "description": "Creates a button and pauses execution until the user clicks it. When clicked, the flow continues through the execution output.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Creates a clickable button.</div><h6>Settings</h6><ul><li><b>Caption</b> - Button text.</li><li><b>Value</b> - Returned value.</li></ul><h6>Output</h6><ul><li><b>Value</b> - Button result.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Echo List",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "7572d3cf-9f0e-4f97-bd94-ca55f572f250",
+          "type": "IO",
+          "node": "EchoListNode",
+          "description": "Outputs the entire list exactly as\nit was received.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Displays all rows from a list.</div><h6>Input</h6><ul><li><b>List</b> - Data to display.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Echo Text",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "d3e53c39-2301-41ab-81bc-db65215d5a43",
+          "type": "IO",
+          "node": "EchoTextNode",
+          "description": "Outputs the provided text\nexactly as it is.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Writes a value to the output console.</div><h6>Input</h6><ul><li><b>Value</b> - Text or value to display.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Text Block to List",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "3c2370e2-2999-421d-a678-fbdd97a8cbd3",
+          "type": "IO",
+          "node": "TextBlockToListNode",
+          "description": "Converts a block of text into a list by splitting it using\nline breaks. Each line becomes a separate item in the output list.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Splits a block of text into a list.</div><h6>Settings</h6><ul><li><b>Delimiter</b> - Split character.</li><li><b>Remove Empty</b> - Ignore empty entries.</li></ul><h6>Output</h6><ul><li><b>List</b> - Generated list.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Text Line",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "31c9d765-9c64-413e-bfc2-c9b0a6115c8a",
+          "type": "IO",
+          "node": "TextLineNode",
+          "description": "Creates a single line of\ntext from the provided input.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Provides a fixed text value.</div><h6>Output</h6><ul><li><b>Text</b> - Configured text.</li></ul></div>"
+        }
+      }
+    ]
+  },
+  {
+    "title": "LOGIC",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Contains Any",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "1791ae1d-dca3-44c9-ab8f-13decb18f05f",
+          "type": "LOGIC",
+          "node": "ContainsAnyNode",
+          "description": "Checks if the input text contains any of the provided keywords or\nvalues. Returns True on the first match found"
+        }
+      },
+      {
+        "title": "Ends With Any",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "9e344086-a85c-48ac-a030-548beff248f6",
+          "type": "LOGIC",
+          "node": "EndsWithAnyNode",
+          "description": "Checks if the input text ends with any of the given values.\nReturns True if a match is found at the end of the text."
+        }
+      },
+      {
+        "title": "Negate Boolean",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "e224fed2-f8a0-4c22-a568-f380506b4e7b",
+          "type": "LOGIC",
+          "node": "NegateBooleanNode",
+          "description": "Inverts the sign of a numeric input"
+        }
+      },
+      {
+        "title": "Random Boolean",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "e3ebe22d-907f-4266-97e0-5d183b22e943",
+          "type": "LOGIC",
+          "node": "RandomBooleanNode",
+          "description": "Generates a random boolean value"
+        }
+      },
+      {
+        "title": "Regex Match",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "099d157a-070a-45ac-86a6-944ad7cd6abe",
+          "type": "LOGIC",
+          "node": "RegexMatchNode",
+          "description": "Checks if the input text matches a specified regular expression\npattern. Returns True if the pattern matches."
+        }
+      },
+      {
+        "title": "Starts With Any",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "09b5c989-cee4-4182-a8dd-7f4c70f52fe9",
+          "type": "LOGIC",
+          "node": "StartsWithAnyNode",
+          "description": "Checks if the input text starts with any of the given values.\nReturns True if a match is found at the beginning of the text."
+        }
+      },
+      {
+        "title": "Has Char",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "20226215-2c89-4008-bf0b-9d04b6c1f2e3",
+          "type": "LOGIC",
+          "node": "HasCharNode",
+          "description": "Checks if the input text contains at least one character from a\ngiven set. Returns True if any character is found"
+        }
+      },
+      {
+        "title": "Has Digits",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "b9906386-0f8f-4956-be89-b0f1fc4019b4",
+          "type": "LOGIC",
+          "node": "HasDigitsNode",
+          "description": "Checks if the input text contains one or more numeric digits.\nReturns True if at least one digit is present."
+        }
+      },
+      {
+        "title": "Has Non-Letter Chars",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "fe139c8c-f853-4fc0-8129-c5174d0cfbf1",
+          "type": "LOGIC",
+          "node": "HasNonLetterCharsNode",
+          "description": "Checks if the input text contains characters that are not\nletters (A–Z or a–z. Returns True if any non-letter\ncharacter is found."
+        }
+      },
+      {
+        "title": "Has WhiteSpace",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "dda1c1ce-7c41-4c9c-a7ed-11cb3cc29706",
+          "type": "LOGIC",
+          "node": "HasWhiteSpaceNode",
+          "description": "Checks if the input text contains any whitespace characters\n(spaces"
+        }
+      },
+      {
+        "title": "Is Null",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "2b634daa-497d-42a1-8791-73144cf4b713",
+          "type": "LOGIC",
+          "node": "IsNullNode",
+          "description": "Checks if the input value is null (Nothing or DBNull and returns True/False."
+        }
+      },
+      {
+        "title": "Is Boolean",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "1965c484-84d5-48e0-885a-d74f0fe1563e",
+          "type": "LOGIC",
+          "node": "IsBooleanNode",
+          "description": "Checks whether the input text represents a boolean value\n(e.g."
+        }
+      },
+      {
+        "title": "Is Date",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "fec66b84-346b-42c1-9c83-cdc8005a2479",
+          "type": "LOGIC",
+          "node": "IsDateNode",
+          "description": "Checks whether the input text is a valid date in any common format.\nReturns True if it can be parsed as a date"
+        }
+      },
+      {
+        "title": "Is Email",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "deb7b17b-a32c-4a5a-a366-71304c71c5d5",
+          "type": "LOGIC",
+          "node": "IsEmailNode",
+          "description": "Checks whether the input text is a valid email address.\nReturns True if the format matches standard email rules."
+        }
+      },
+      {
+        "title": "Is Empty",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "167e9233-b80f-4d3a-9e18-b9563c6e820f",
+          "type": "LOGIC",
+          "node": "IsEmptyNode",
+          "description": "Checks whether the input text is empty or consists only of\nwhitespace. Returns True if the input has no meaningful content."
+        }
+      },
+      {
+        "title": "Is Equal",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "89d98551-67fb-40ca-99b0-6169e4b8a1a3",
+          "type": "LOGIC",
+          "node": "IsEqualNode",
+          "description": "Compares two values for equality. Returns True if the values are\nidentical"
+        }
+      },
+      {
+        "title": "Is GUID",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "39f4a942-07b0-4cbf-9139-e2a8219a7b27",
+          "type": "LOGIC",
+          "node": "IsGuidNode",
+          "description": "Checks whether the input text is a valid GUID\n(Globally Unique Identifier. Returns True if\nthe format matches a standard GUID structure."
+        }
+      },
+      {
+        "title": "Is Hexadecimal",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "2ca39224-f17f-4417-a822-90ec49a6309c",
+          "type": "LOGIC",
+          "node": "IsHexadecimalNode",
+          "description": "Checks if the input text is a valid hexadecimal number\n(e.g."
+        }
+      },
+      {
+        "title": "Is In List",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "e0c0c1ec-1fe1-478f-8fb6-a5b7d89a7fb7",
+          "type": "LOGIC",
+          "node": "IsInListNode",
+          "description": "Checks if the input value exists within a predefined\nlist of values. Returns True if a match is found."
+        }
+      },
+      {
+        "title": "Is Lowercase",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "aa66aa7b-54e0-491b-b902-b01f32065dfa",
+          "type": "LOGIC",
+          "node": "IsLowerCaseNode",
+          "description": "Checks if the entire input text is written in lowercase\nletters. Returns True only if all characters are lowercase."
+        }
+      },
+      {
+        "title": "Is Not Equal",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "b4ffc342-1829-48b9-923f-5cf4efeec090",
+          "type": "LOGIC",
+          "node": "IsNotEqualNode",
+          "description": "Compares two values for inequality. Returns True if the values\nare different"
+        }
+      },
+      {
+        "title": "Is Numeric",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "1b6446b8-c917-4c59-90d1-0082c6aea57e",
+          "type": "LOGIC",
+          "node": "IsNumericNode",
+          "description": "Checks whether the input text represents a valid numeric value.\nReturns True for integers or decimals"
+        }
+      },
+      {
+        "title": "Is Octal",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "a754d2ce-2666-4c3e-8331-af14cf4f10e3",
+          "type": "LOGIC",
+          "node": "IsOctalNode",
+          "description": "Checks if the input text is a valid octal number"
+        }
+      },
+      {
+        "title": "Is Prime",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "4e2e17ee-78ba-443a-b3dd-3619a25f9106",
+          "type": "LOGIC",
+          "node": "IsPrimeNode",
+          "description": "Determines if a given integer is a prime number.\nReturns True if the number has no divisors other than 1 and itself."
+        }
+      },
+      {
+        "title": "Is Pattern Valid",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "bd66c8c2-69b5-4116-ad46-fa3a1f0de785",
+          "type": "LOGIC",
+          "node": "IsPatternValidNode",
+          "description": "Validates if the input text matches a specific string\npattern (e.g."
+        }
+      },
+      {
+        "title": "Is Uppercase",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "e8ba7ae9-ccf7-4a2a-bfb6-5d5d55920283",
+          "type": "LOGIC",
+          "node": "IsUpperCaseNode",
+          "description": "Checks if the entire input text is written in uppercase\nletters. Returns True only if all characters are uppercase."
+        }
+      },
+      {
+        "title": "Is URL",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "30952ff4-b135-4b8f-a4a8-59d7608fa3cd",
+          "type": "LOGIC",
+          "node": "IsUrlNode",
+          "description": "Checks whether the input text is a valid URL.\nReturns True if the format includes a valid\nprotocol and domain."
+        }
+      },
+      {
+        "title": "Is Valid Binary",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "9d9f448d-74dd-4401-bbb0-52017e6faf18",
+          "type": "LOGIC",
+          "node": "IsValidBinaryNode",
+          "description": "Checks if the input text consists only of binary digits\n(0 and 1. Returns True if valid binary format."
+        }
+      },
+      {
+        "title": "Is Valid JSON",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "ec47e60e-f2f3-4f82-812b-6f7b412145c0",
+          "type": "LOGIC",
+          "node": "IsValidJsonNode",
+          "description": "Checks whether the input text is a valid JSON string.\nReturns True if it can be parsed without errors."
+        }
+      },
+      {
+        "title": "Is Valid XML",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "5d59af23-25f5-4709-be41-0ce836dafa36",
+          "type": "LOGIC",
+          "node": "IsValidXmlNode",
+          "description": "Checks whether the input text is a valid XML document.\nReturns True if it can be parsed without errors."
+        }
+      },
+      {
+        "title": "Compare",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "5735df71-0d79-4e89-b51d-5c6419db940d",
+          "type": "LOGIC",
+          "node": "CompareNode",
+          "description": "Compares two values using a selected operator and returns a boolean result."
+        }
+      }
+    ]
+  },
+  {
+    "title": "MATH",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Absolute",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "5ba16b9c-d60b-47da-9d79-174e593811db",
+          "type": "MATH",
+          "node": "AbsoluteNode",
+          "description": "Returns the absolute value of a numeric input"
+        }
+      },
+      {
+        "title": "Ceil",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "3a3efaf8-11ca-4c45-b4a9-8f9b38f2bf92",
+          "type": "MATH",
+          "node": "CeilNode",
+          "description": "Rounds a numeric input up to the nearest integer\ngreater than or equal to the input value."
+        }
+      },
+      {
+        "title": "Extract Decimal Part",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "b7c914f2-c055-4110-bd5c-e75888113924",
+          "type": "MATH",
+          "node": "ExtractDecimalPartNode",
+          "description": "Extracts the decimal (fractional part of\na numeric input as a separate value."
+        }
+      },
+      {
+        "title": "Floor",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "d84addee-8612-47ad-bb57-cca44a9c9eb6",
+          "type": "MATH",
+          "node": "FloorNode",
+          "description": "Rounds a numeric input down to the nearest\ninteger less than or equal to the input value."
+        }
+      },
+      {
+        "title": "Lerp",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "b4d85b6b-16cc-43c3-ae05-aecee9efa03c",
+          "type": "MATH",
+          "node": "LerpNode",
+          "description": "Linearly interpolates between two numeric values based on a given ratio (from 0 to 1."
+        }
+      },
+      {
+        "title": "Math Negate",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "cf89e6ce-4e76-4012-b07e-004e70f2c727",
+          "type": "MATH",
+          "node": "MathNegateNode",
+          "description": "Inverts the sign of a numeric input"
+        }
+      },
+      {
+        "title": "Math Round",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "1b02ec8a-ec6f-44b4-af6b-e5b14b36272c",
+          "type": "MATH",
+          "node": "MathRoundNode",
+          "description": "Rounds a numeric input to the nearest integer or\nto a specified number of decimal places."
+        }
+      },
+      {
+        "title": "Sign",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "97477f12-eb04-408a-b086-9bdcf7f7475d",
+          "type": "MATH",
+          "node": "SignNode",
+          "description": "Determines the sign of a numeric input.\nReturns -1 for negative numbers"
+        }
+      },
+      {
+        "title": "Truncate",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "1d673571-4491-4814-b1c5-913c78e8c658",
+          "type": "MATH",
+          "node": "TruncateNode",
+          "description": "Removes the fractional part of a numeric input"
+        }
+      },
+      {
+        "title": "Math Add",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "a8cf1395-15ed-414d-be45-815abe73fe56",
+          "type": "MATH",
+          "node": "MathAddNode",
+          "description": "Performs an addition operation between two numeric\ninputs and outputs the result."
+        }
+      },
+      {
+        "title": "Math Divide",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "19278aa5-5dc0-4f30-9f09-869f85247aed",
+          "type": "MATH",
+          "node": "MathDivideNode",
+          "description": "Performs a division operation between two numeric\ninputs and outputs the quotient. Handles division\nby zero according to configuration."
+        }
+      },
+      {
+        "title": "Math Multiply",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "f35fffcb-9209-4ca0-aebf-da9eb3c42ed1",
+          "type": "MATH",
+          "node": "MathMultiplyNode",
+          "description": "Performs a multiplication operation between two\nnumeric inputs and outputs the product."
+        }
+      },
+      {
+        "title": "Math Subtract",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "65cef9d1-3b6d-4a40-a398-bda6d4055444",
+          "type": "MATH",
+          "node": "MathSubtractNode",
+          "description": "Performs a subtraction operation by subtracting\nthe second numeric input from the first and\noutputs the result."
+        }
+      },
+      {
+        "title": "Log (Base 10)",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "5620f0f6-1d94-4f22-8c5d-a53fd308736c",
+          "type": "MATH",
+          "node": "Log10Node",
+          "description": "Calculates the base-10 logarithm of a numeric input.\nReturns the power to which 10 must be raised to produce\nthe input."
+        }
+      },
+      {
+        "title": "Log (Natural)",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "b0bbe7fa-381b-40a8-801e-0cb0ff145e02",
+          "type": "MATH",
+          "node": "LogNode",
+          "description": "Calculates the natural logarithm (base e of a numeric\ninput. Returns the power to which e must be raised to\nproduce the input."
+        }
+      },
+      {
+        "title": "Cubic Root",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "565e2a55-8063-4ba1-92d9-99b46ee1f37e",
+          "type": "MATH",
+          "node": "CubicRootNode",
+          "description": "Calculates the cube root of a numeric input.\nReturns the real root value."
+        }
+      },
+      {
+        "title": "Square Root",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "453fea6f-39ca-4255-a5f7-02565fad8f8b",
+          "type": "MATH",
+          "node": "SquareRootNode",
+          "description": "Calculates the square root of a numeric input.\nReturns the non-negative root value."
+        }
+      },
+      {
+        "title": "aCos",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "691730bc-0eb8-4a83-8f50-cdb8f5167105",
+          "type": "MATH",
+          "node": "ACosNode",
+          "description": "Calculates the arccosine (inverse cosine of a\nnumeric input"
+        }
+      },
+      {
+        "title": "aSin",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "85d52706-c986-4ea6-bf44-8f1060c892cf",
+          "type": "MATH",
+          "node": "ASinNode",
+          "description": "Calculates the arcsine (inverse sine of a\nnumeric input"
+        }
+      },
+      {
+        "title": "aTan",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "4f004a0e-402d-42f0-9fe6-5a3b2d874ae9",
+          "type": "MATH",
+          "node": "ATanNode",
+          "description": "Calculates the arctangent (inverse tangent of a\nnumeric input"
+        }
+      },
+      {
+        "title": "Cos",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "23f9cfba-4f3b-4ea2-9062-d4e12ea40865",
+          "type": "MATH",
+          "node": "CosNode",
+          "description": "Calculates the cosine of a numeric input\n(in radians and outputs the result."
+        }
+      },
+      {
+        "title": "Sin",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "ea7e3611-f259-4d10-9a82-ac5824a537fa",
+          "type": "MATH",
+          "node": "SinNode",
+          "description": "Calculates the sine of a numeric input\n(in radians and outputs the result."
+        }
+      },
+      {
+        "title": "Tan",
+        "icon": "fa-duotone fa-calculator",
+        "data": {
+          "id": "05a749f3-433f-4ac6-b534-427d831a26db",
+          "type": "MATH",
+          "node": "TanNode",
+          "description": "Calculates the tangent of a numeric input\n(in radians and outputs the result."
+        }
+      }
+    ]
+  },
+  {
+    "title": "MATH_FUNCTIONS",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Fibonacci Nth Term",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "10f9051d-8bb1-439f-a4dc-5d3c7306939a",
+          "type": "MATH_FUNCTIONS",
+          "node": "FibonacciNthTermNode",
+          "description": "Calculates the Nth term in\nthe Fibonacci sequence."
+        }
+      },
+      {
+        "title": "Greatest Common Divisor",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "78d9cf6a-50c0-41c4-989c-beffd6a96fc9",
+          "type": "MATH_FUNCTIONS",
+          "node": "GreatestCommonDivisorNode",
+          "description": "Calculates the greatest common divisor\n(GCD of two integers."
+        }
+      },
+      {
+        "title": "Hypotenuse",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "a3c9107a-26e9-4dc1-bed0-772a7b1e0a98",
+          "type": "MATH_FUNCTIONS",
+          "node": "HypotenuseNode",
+          "description": "Calculates the length of the hypotenuse of\na right triangle given the lengths of the\nother two sides."
+        }
+      },
+      {
+        "title": "Math Power (xⁿ)",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "52bdcade-2a99-4343-8ffe-afea515e5a08",
+          "type": "MATH_FUNCTIONS",
+          "node": "PowerNode",
+          "description": "Raises a numeric base input to the power of the\nexponent input and outputs the result."
+        }
+      },
+      {
+        "title": "Next Prime",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "2a52c0be-9b6e-41a5-96d7-50b136c5ac6b",
+          "type": "MATH_FUNCTIONS",
+          "node": "NextPrimeNode",
+          "description": "Finds the next prime number\ngreater than the given value."
+        }
+      },
+      {
+        "title": "Proportional Scaling",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "264ec6fa-5ea5-4801-bef9-47a185cdc350",
+          "type": "MATH_FUNCTIONS",
+          "node": "ProportionalScalingNode",
+          "description": "Scales a value proportionally\nfrom one range to another."
+        }
+      },
+      {
+        "title": "Degrees to Radians",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "1d3bd2a3-3c26-4481-9017-06a1ac2765d0",
+          "type": "MATH_FUNCTIONS",
+          "node": "DegreesToRadiansNode",
+          "description": "Converts an angle from degrees to radians."
+        }
+      },
+      {
+        "title": "Radians to Degrees",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "e78f013c-e7b7-4667-94ac-2ab35a2bf4ee",
+          "type": "MATH_FUNCTIONS",
+          "node": "RadiansToDegreesNode",
+          "description": "Converts an angle from radians to degrees."
+        }
+      },
+      {
+        "title": "Area: Circle",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "8e562ba5-284a-4bc6-a25f-7379444b1d80",
+          "type": "MATH_FUNCTIONS",
+          "node": "AreaOfCircleNode",
+          "description": "Calculates the area of a circle using the given radius."
+        }
+      },
+      {
+        "title": "Area: Rectangle",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "33f88ce9-b826-499f-9577-000db9a11060",
+          "type": "MATH_FUNCTIONS",
+          "node": "AreaOfRectangleNode",
+          "description": "Calculates the area of a rectangle using width and height."
+        }
+      },
+      {
+        "title": "Area: Triangle",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "c9d7e286-97cd-4ab5-98cb-39e8f3a6a8d8",
+          "type": "MATH_FUNCTIONS",
+          "node": "AreaOfTriangleNode",
+          "description": "Calculates the area of a triangle using base and height."
+        }
+      },
+      {
+        "title": "Distance 2D",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "3970be6d-7cf2-4764-8908-ae3c63128a03",
+          "type": "MATH_FUNCTIONS",
+          "node": "Distance2DNode",
+          "description": "Calculates the Euclidean distance between two points in a 2D plane.\nReceives the X and Y coordinates of both points and returns the\nstraight-line distance between them."
+        }
+      },
+      {
+        "title": "Distance 3D",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "70777a6e-5107-406f-b740-d96850704277",
+          "type": "MATH_FUNCTIONS",
+          "node": "Distance3DNode",
+          "description": "Calculates the Euclidean distance between two points in 3D space.\nReceives the X"
+        }
+      },
+      {
+        "title": "Binary → Decimal",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "87253d96-3292-493b-ae9b-98ed9e874e16",
+          "type": "MATH_FUNCTIONS",
+          "node": "BinaryToDecimalNode",
+          "description": "Converts a binary string input into its equivalent\ndecimal integer value."
+        }
+      },
+      {
+        "title": "Binary → Hex",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "d782df84-8730-4295-9d1d-774643750dc2",
+          "type": "MATH_FUNCTIONS",
+          "node": "BinaryToHexNode",
+          "description": "Converts a binary string input into its equivalent\nhexadecimal string representation."
+        }
+      },
+      {
+        "title": "Decimal → Binary",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "d099c34a-0dd5-450b-b8f6-f241b12d66f3",
+          "type": "MATH_FUNCTIONS",
+          "node": "DecimalToBinaryNode",
+          "description": "Converts a hexadecimal string input into its\nequivalent binary string representation."
+        }
+      },
+      {
+        "title": "Decimal → Hex",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "cdd31ea7-887a-409c-a4a1-d42e941d1888",
+          "type": "MATH_FUNCTIONS",
+          "node": "DecimalToHexNode",
+          "description": "Converts a decimal integer input into its\nequivalent hexadecimal string representation."
+        }
+      },
+      {
+        "title": "Decimal → Octal",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "f923f415-6287-4baa-a614-ea271dfa0777",
+          "type": "MATH_FUNCTIONS",
+          "node": "DecimalToOctalNode",
+          "description": "Converts a decimal integer input into\nits equivalent octal string representation."
+        }
+      },
+      {
+        "title": "Hex → Binary",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "975ea3a6-bc57-49cd-931f-dc0635e0538d",
+          "type": "MATH_FUNCTIONS",
+          "node": "HexToBinaryNode",
+          "description": "Converts a hexadecimal string input into its\nequivalent binary string representation."
+        }
+      },
+      {
+        "title": "Hex → Decimal",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "e212fda2-d3ae-49c6-b358-b5925a254a59",
+          "type": "MATH_FUNCTIONS",
+          "node": "HexToDecimalNode",
+          "description": "Converts a hexadecimal string input into its\nequivalent decimal integer value."
+        }
+      },
+      {
+        "title": "Normalize Decimal Separator",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "b96d8a46-6b38-4d68-a338-64358c5a9f27",
+          "type": "MATH_FUNCTIONS",
+          "node": "NormalizeDecimalSeparatorNode",
+          "description": "Converts all decimal separators in a\nnumber to a dot (. for normalization."
+        }
+      },
+      {
+        "title": "Octal → Decimal",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "ec86d95b-4c73-49ab-a55e-dd9b039a9c8e",
+          "type": "MATH_FUNCTIONS",
+          "node": "OctalToDecimalNode",
+          "description": "Converts an octal string input into its\nequivalent decimal integer value."
+        }
+      },
+      {
+        "title": "Pad Binary",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "4c6b02da-9b2b-45c6-b613-e12162d5003e",
+          "type": "MATH_FUNCTIONS",
+          "node": "PadBinaryNode",
+          "description": "Adds leading zeros to a binary string to\nreach a specified length."
+        }
+      },
+      {
+        "title": "Pad Hexadecimal",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "815941c4-b9c7-43ba-9e20-84ef7ab7ebbd",
+          "type": "MATH_FUNCTIONS",
+          "node": "PadHexadecimalNode",
+          "description": "Pads a hexadecimal number on the left with\nzeros until it reaches the specified minimum\nlength."
+        }
+      },
+      {
+        "title": "Random Float",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "11e4f889-330a-4e92-9a27-9cfa92374755",
+          "type": "MATH_FUNCTIONS",
+          "node": "RandomFloatNode",
+          "description": "Generates a random single-precision floating-point\nnumber between 0.0 and 1.0."
+        }
+      },
+      {
+        "title": "Random from List",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "5036300d-f923-4c49-b3f3-22792f10a160",
+          "type": "MATH_FUNCTIONS",
+          "node": "RandomFromListNode",
+          "description": "Returns a random item from a list of values."
+        }
+      },
+      {
+        "title": "Random Integer",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "3d9e982d-f45f-44cd-929e-3a6a1ae81e9d",
+          "type": "MATH_FUNCTIONS",
+          "node": "RandomIntegerNode",
+          "description": "Generates a random integer within a specified\nrange"
+        }
+      },
+      {
+        "title": "Seed Random",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "25ac5cb8-6844-4575-b2d9-3f57dcf6aa57",
+          "type": "MATH_FUNCTIONS",
+          "node": "SeedRandomNode",
+          "description": "Generates a reproducible sequence of random\nnumbers based on a provided seed value."
+        }
+      },
+      {
+        "title": "Clamp",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "8de62e63-fb9b-42a3-b43d-e2a416a65da4",
+          "type": "MATH_FUNCTIONS",
+          "node": "ClampNode",
+          "description": "Restricts a numeric input to lie within a\nspecified minimum and maximum range. Values\noutside the range are clamped to the nearest\nboundary."
+        }
+      },
+      {
+        "title": "Is Between",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "7d3fcf2a-a40a-4f81-93f1-9bd4171b6ff8",
+          "type": "MATH_FUNCTIONS",
+          "node": "IsBetweenNode",
+          "description": "Checks if a value is between two boundaries (inclusive."
+        }
+      },
+      {
+        "title": "Math Mod",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "96a85ae7-10ee-456e-89e5-365f861a2df5",
+          "type": "MATH_FUNCTIONS",
+          "node": "MathModNode",
+          "description": "Calculates the remainder of the division between\ntwo numeric inputs. Outputs the modulo result."
+        }
+      },
+      {
+        "title": "Modulo Between Range",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "c6a9caa2-2ca9-4f9a-a6f7-ea06c552d98c",
+          "type": "MATH_FUNCTIONS",
+          "node": "ModuloRangeNode",
+          "description": "Calculates the modulo of a numeric input within a\nspecified range"
+        }
+      },
+      {
+        "title": "Remap",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "60c0bbc8-f21e-4892-b51e-7851e397e5ff",
+          "type": "MATH_FUNCTIONS",
+          "node": "RemapNode",
+          "description": "Remaps a value from one range to another"
+        }
+      },
+      {
+        "title": "Wrap",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "b7e1a270-67fd-4ab9-86dd-34c26da40eb2",
+          "type": "MATH_FUNCTIONS",
+          "node": "WrapNode",
+          "description": "Wraps a numeric value cyclically within a given minimum and maximum."
+        }
+      },
+      {
+        "title": "Calculate Percentage",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "982dada2-188a-4d13-ba00-15ebc850e0e3",
+          "type": "MATH_FUNCTIONS",
+          "node": "CalculatePercentageNode",
+          "description": "Calculates the percentage of a given value\nrelative to a total. Outputs the computed\n percentage."
+        }
+      },
+      {
+        "title": "Calculate Ratio",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "76b487dd-7f64-4564-b19c-94a7b5dd8f6f",
+          "type": "MATH_FUNCTIONS",
+          "node": "CalculateRatioNode",
+          "description": "Calculates the ratio between two values"
+        }
+      },
+      {
+        "title": "Rule of Three",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "1e595d63-0310-46dc-8730-3adb1973531d",
+          "type": "MATH_FUNCTIONS",
+          "node": "RuleOfThreeNode",
+          "description": "Performs a rule of three calculation:\ngiven three numeric values"
+        }
+      },
+      {
+        "title": "Inverse Rule of 3",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "43992af1-e6de-42fd-9548-c5d052dac055",
+          "type": "MATH_FUNCTIONS",
+          "node": "InverseRuleOfThreeNode",
+          "description": "Solves an inverse rule of three calculation:\nif A increases"
+        }
+      },
+      {
+        "title": "Percentage is A of B",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "6e2b0383-f941-4b4c-89aa-993e0808462b",
+          "type": "MATH_FUNCTIONS",
+          "node": "PercentageOfAIsBNode",
+          "description": "Calculates what percentage value A is of value B."
+        }
+      },
+      {
+        "title": "Percentage of Value",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "fc0405b2-9ad5-47a3-9ff9-f1e4da20c903",
+          "type": "MATH_FUNCTIONS",
+          "node": "PercentageOfValueNode",
+          "description": "Calculates the given percentage of a total value."
+        }
+      },
+      {
+        "title": "Volume: Cone",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "2690ed3b-71e2-4732-bdea-458f9369ba87",
+          "type": "MATH_FUNCTIONS",
+          "node": "VolumeConeNode",
+          "description": "Calculates the volume of a cone using radius and height."
+        }
+      },
+      {
+        "title": "Volume: Cube",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "729794e0-8789-4634-aae0-a1f8eb8c7e08",
+          "type": "MATH_FUNCTIONS",
+          "node": "VolumeCubeNode",
+          "description": "Calculates the volume of a cube using the side length."
+        }
+      },
+      {
+        "title": "Volume: Cylinder",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "7a6e5183-6fc5-49ce-9799-d10988f73df0",
+          "type": "MATH_FUNCTIONS",
+          "node": "VolumeCylinderNode",
+          "description": "Calculates the volume of a cylinder using radius and height."
+        }
+      },
+      {
+        "title": "Volume: Rectangular Prism",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "ad70a43b-7ea4-46f4-8896-2c8b8fbe0d8a",
+          "type": "MATH_FUNCTIONS",
+          "node": "VolumeRectangularPrismNode",
+          "description": "Calculates the volume of a rectangular prism using width"
+        }
+      },
+      {
+        "title": "Volume: Sphere",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "670509b2-9195-4af1-ace4-193fd5c48b7a",
+          "type": "MATH_FUNCTIONS",
+          "node": "VolumeSphereNode",
+          "description": "Calculates the volume of a sphere using the radius."
+        }
+      },
+      {
+        "title": "Volume: Square Pyramid",
+        "icon": "fa-duotone fa-function",
+        "data": {
+          "id": "3fd42034-ba34-445d-8f9d-278518a35840",
+          "type": "MATH_FUNCTIONS",
+          "node": "VolumeSquarePyramidNode",
+          "description": "Calculates the volume of a square pyramid using base side and height."
+        }
+      }
+    ]
+  },
+  {
+    "title": "SCRIPT",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Terminate Program",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "d991ddd7-ed8a-40fa-ae81-18499cf59f38",
+          "type": "SCRIPT",
+          "node": "TerminateProgramNode",
+          "description": "Terminates program execution immediately.\nOptionally shows a message before exit."
+        }
+      },
+      {
+        "title": "Convert To Date",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "87abd191-a3e0-43f8-8de1-b3f9ada40554",
+          "type": "SCRIPT",
+          "node": "ConvertToDateNode",
+          "description": "Converts an input value to a date/time type.\nUseful for handling and comparing temporal data."
+        }
+      },
+      {
+        "title": "Convert To Integer",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "7701fcd5-e493-422f-a5c2-393750e5b562",
+          "type": "SCRIPT",
+          "node": "ConvertToIntegerNode",
+          "description": "Converts an input value to an integer type. Useful for\nensuring numeric data is correctly typed for calculations\nor comparisons."
+        }
+      },
+      {
+        "title": "Convert To Decimal",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "07af22a5-730f-45a8-a6d9-dd95855baeff",
+          "type": "SCRIPT",
+          "node": "ConvertToDecimalNode",
+          "description": "Converts an input value to a Decimal-precision\nfloating-point number. Suitable for less precise\ndecimal calculations with lower memory usage."
+        }
+      },
+      {
+        "title": "If",
+        "icon": "fa-duotone fa-code-branch",
+        "data": {
+          "id": "e9e2f2d4-3c8d-4f91-9c0f-8f0d9d6f8b01",
+          "type": "SCRIPT",
+          "node": "IfNode",
+          "description": "Executes one of two execution paths\nbased on a Boolean condition.\nOutputs: True and False."
+        }
+      },
+      {
+        "title": "Switch",
+        "icon": "fa-duotone fa-code-branch",
+        "data": {
+          "id": "7f5f5f4c-4d96-4f7f-9d8a-7d3a92f9b8c1",
+          "type": "SCRIPT",
+          "node": "SwitchNode",
+          "description": "Executes one of multiple execution paths\nbased on a value comparison.\nOutputs: Cases and Default."
+        }
+      },
+      {
+        "title": "Convert To String",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "435e96ec-aa29-4bad-9531-82fa2dc7d366",
+          "type": "SCRIPT",
+          "node": "ConvertToStringNode",
+          "description": "Converts an input value to a string type.\nUseful for formatting data or preparing it\nfor text operations."
+        }
+      },
+      {
+        "title": "Script PHP",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "a841b266-7370-4f4c-bb22-806b211a94ad",
+          "type": "SCRIPT",
+          "node": "PhpScriptNode",
+          "description": "Allows writing and executing custom PHP code within\nthe flow. Supports multiple inputs and produces outputs\nbased on the script logic."
+        }
+      },
+      {
+        "title": "While (true) Do",
+        "icon": "fa-duotone fa-repeat",
+        "data": {
+          "id": "c3d1a6f2-9b47-4d8e-a521-7e9b6c0f4d83",
+          "type": "SCRIPT",
+          "node": "WhileDoNode",
+          "description": "Repeats execution of a block while the specified\ncondition remains true. Supports a dedicated\nloop body with start and end execution ports.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-3'>Executes a block repeatedly while a condition evaluates to true.</div><h6>Purpose</h6><p>Creates a loop that continues running as long as the supplied condition remains true.</p><h6>Ports</h6><ul><li><strong>Input</strong> - Starts execution of the loop.</li><li><strong>Completed</strong> - Executed after the loop finishes.</li><li><strong>Loop Start</strong> - Entry point of the loop body.</li><li><strong>Condition</strong> - Boolean expression that controls the loop.</li><li><strong>Loop End</strong> - Connect the last node of the loop body here.</li></ul><h6>Example</h6><pre>$count < 10</pre><p>The loop will continue executing while the condition remains true.</p><div class='alert alert-warning mt-3 mb-0'>Ensure the loop condition can eventually become false, otherwise the flow may never exit.</div></div>"
+        }
+      },
+      {
+        "title": "Repeat Until (true)",
+        "icon": "fa-duotone fa-repeat",
+        "data": {
+          "id": "7f8e4c4a-4e77-4f78-bf4e-5f8b2f4c9a12",
+          "type": "SCRIPT",
+          "node": "RepeatUntilNode",
+          "description": "Repeats execution of a block until the specified\ncondition becomes true. Supports a dedicated\nloop body with start and end execution ports.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-3'>Executes a block repeatedly until a condition evaluates to true.</div><h6>Purpose</h6><p>Creates a loop that always executes at least once and continues running until the supplied condition becomes true.</p><h6>Ports</h6><ul><li><strong>Input</strong> - Starts execution of the loop.</li><li><strong>Completed</strong> - Executed after the loop finishes.</li><li><strong>Loop Start</strong> - Entry point of the loop body.</li><li><strong>Condition</strong> - Boolean expression that controls the loop.</li><li><strong>Loop End</strong> - Connect the last node of the loop body here.</li></ul><h6>Example</h6><pre>$count >= 10</pre><p>The loop will continue executing until the condition becomes true.</p><div class='alert alert-warning mt-3 mb-0'>Ensure the loop body can eventually satisfy the condition, otherwise the flow may never exit.</div></div>"
+        }
+      },
+      {
+        "title": "For (from) To (to) Do [step]",
+        "icon": "fa-duotone fa-arrow-right-arrow-left",
+        "data": {
+          "id": "9b7f4a8e-2c11-4c0b-a9d7-6f3e8b2a1d45",
+          "type": "SCRIPT",
+          "node": "ForToDoNode",
+          "description": "Executes a block a fixed number of times using\nstart, end and step values. Supports a dedicated\nloop body with start and end execution ports.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-3'>Executes a block repeatedly using a start value, end value and optional step.</div><h6>Purpose</h6><p>Creates a counting loop that runs from the specified start value to the specified end value using the configured step increment.</p><h6>Ports</h6><ul><li><strong>Input</strong> - Starts execution of the loop.</li><li><strong>Completed</strong> - Executed after the loop finishes.</li><li><strong>Loop Start</strong> - Entry point of the loop body.</li><li><strong>Loop End</strong> - Connect the last node of the loop body here.</li></ul><h6>Fields</h6><ul><li><strong>From</strong> - Starting value.</li><li><strong>To</strong> - Ending value.</li><li><strong>Step</strong> - Increment or decrement value applied on each iteration.</li></ul><h6>Examples</h6><pre>From: 1\nTo: 10\nStep: 1</pre><pre>From: 10\nTo: 1\nStep: -1</pre><div class='alert alert-warning mt-3 mb-0'>Avoid using a step value of zero, as the loop would never progress.</div></div>"
+        }
+      },
+      {
+        "title": "End Loop",
+        "icon": "fa-duotone fa-rotate-left",
+        "data": {
+          "id": "f3b89d9d-6a6e-4c8f-b8a1-9d84b7d11c11",
+          "type": "SCRIPT",
+          "node": "EndLoopNode",
+          "description": "Marks the end of a loop body.\nUsed by Repeat Until, While and For loops.\nDoes not generate code."
+        }
+      },
+      {
+        "title": "Try Catch Finally",
+        "icon": "fa-duotone fa-shield-exclamation",
+        "data": {
+          "id": "f4d9c3b7-8f21-4e6c-9a45-2b7d8f1c6e90",
+          "type": "SCRIPT",
+          "node": "TryCatchFinallyNode",
+          "description": "Executes a protected block of code and provides\nseparate execution paths for exception handling\nand cleanup operations.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-3'>Executes code inside a protected block with support for Catch and Finally sections.</div><h6>Purpose</h6><p>Allows execution to continue safely when exceptions occur and provides a dedicated cleanup section that always executes.</p><h6>Ports</h6><ul><li><strong>Input</strong> - Starts execution.</li><li><strong>Completed</strong> - Executed after the Try/Catch/Finally block completes.</li><li><strong>Try Start</strong> - Entry point of the protected code block.</li><li><strong>Try End</strong> - Exit point of the protected code block.</li><li><strong>Catch Start</strong> - Entry point executed when an exception occurs.</li><li><strong>Catch End</strong> - Exit point of the Catch block.</li><li><strong>Finally Start</strong> - Entry point of the cleanup block.</li><li><strong>Finally End</strong> - Exit point of the Finally block.</li></ul><div class='alert alert-warning mt-3 mb-0'>The Finally block executes regardless of whether the Try block succeeds or an exception is caught.</div></div>"
+        }
+      },
+      {
+        "title": "Break",
+        "icon": "fa-duotone fa-arrow-right-from-bracket",
+        "data": {
+          "id": "5c3e2a91-6a47-4f7d-8f2a-3e9c7b1d4f62",
+          "type": "SCRIPT",
+          "node": "BreakNode",
+          "description": "Immediately exits the current loop and continues\nexecution after the loop block.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-3'>Exits the current loop immediately.</div><h6>Purpose</h6><p>Stops execution of the current loop and continues with the next instruction after the loop.</p><h6>Usage</h6><p>Can be used inside Repeat..Until, While..Do and For..To..Do loops.</p><div class='alert alert-warning mt-3 mb-0'>Using Break outside a loop will generate invalid code.</div></div>"
+        }
+      },
+      {
+        "title": "Continue",
+        "icon": "fa-duotone fa-forward-step",
+        "data": {
+          "id": "8f2b7d14-1c63-49e5-a92b-5d8e4c7f1a33",
+          "type": "SCRIPT",
+          "node": "ContinueNode",
+          "description": "Skips the remaining instructions of the current\nloop iteration and proceeds to the next cycle.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-3'>Skips to the next loop iteration.</div><h6>Purpose</h6><p>Stops execution of the current iteration and immediately starts the next loop cycle.</p><h6>Usage</h6><p>Can be used inside Repeat..Until, While..Do and For..To..Do loops.</p><div class='alert alert-warning mt-3 mb-0'>Using Continue outside a loop will generate invalid code.</div></div>"
+        }
+      },
+      {
+        "title": "Throw Exception",
+        "icon": "fa-duotone fa-triangle-exclamation",
+        "data": {
+          "id": "2d8e4c71-7a3f-4b5d-b92f-6c1e8a4d3f59",
+          "type": "SCRIPT",
+          "node": "ThrowExceptionNode",
+          "description": "Raises an exception with a custom message.\nCan be handled by a Try Catch Finally block.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-3'>Raises an exception.</div><h6>Purpose</h6><p>Stops normal execution and transfers control to the nearest Catch block.</p><h6>Input</h6><ul><li><strong>Message</strong> - Exception message to be thrown.</li></ul><h6>Example</h6><pre>Product EAN is invalid</pre><div class='alert alert-warning mt-3 mb-0'>If no Catch block exists, execution may terminate immediately.</div></div>"
+        }
+      },
+      {
+        "title": "Exception Message",
+        "icon": "fa-duotone fa-circle-exclamation",
+        "data": {
+          "id": "6a7f3d2b-8e14-42c9-b5f7-1d4e8a9c3b65",
+          "type": "SCRIPT",
+          "node": "GetExceptionMessageNode",
+          "description": "Returns the message associated with the current\nexception being processed inside a Catch block.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-3'>Retrieves the current exception message.</div><h6>Purpose</h6><p>Provides access to the text message of the exception currently being handled.</p><h6>Output</h6><ul><li><strong>Message</strong> - Exception message text.</li></ul><div class='alert alert-warning mt-3 mb-0'>This node should only be used inside a Catch branch.</div></div>"
+        }
+      }
+    ]
+  },
+  {
+    "title": "STRINGS",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Check Similarity",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "e471484e-4ac8-45b4-8b8a-6137284df71c",
+          "type": "STRINGS",
+          "node": "CheckSimilarityNode",
+          "description": "Compares two texts and returns\na similarity score between 0 and 100."
+        }
+      },
+      {
+        "title": "Count Occurrences",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "51a63dc7-e20d-4978-9e1b-f31fe7594aea",
+          "type": "STRINGS",
+          "node": "CountOccurrencesNode",
+          "description": "Counts how many times a specified substring\nappears in the input text."
+        }
+      },
+      {
+        "title": "Count Words",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "9121bad6-6d99-4ff7-810a-7bc770ee061b",
+          "type": "STRINGS",
+          "node": "CountWordsNode",
+          "description": "Counts the number of words in the input text."
+        }
+      },
+      {
+        "title": "Is Palindrome",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "c5031c5b-bc59-4992-a4b6-b72f81de4e21",
+          "type": "STRINGS",
+          "node": "IsPalindromeNode",
+          "description": "Determines whether the input text reads\nthe same forwards and backwards."
+        }
+      },
+      {
+        "title": "Regex Extract",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "64657134-249e-42b9-9bd7-de3e01021dd4",
+          "type": "STRINGS",
+          "node": "RegexExtractNode",
+          "description": "Extracts all substrings from the input text that\nmatch a specified regular expression pattern."
+        }
+      },
+      {
+        "title": "String Length",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "0bbeffa6-4ffc-4e95-94ef-d5a33fd41230",
+          "type": "STRINGS",
+          "node": "StringLengthNode",
+          "description": "Returns the number of characters in the input text."
+        }
+      },
+      {
+        "title": "Extract Letters",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "1b99a5ae-31e6-4cdd-b188-7c19861c73d8",
+          "type": "STRINGS",
+          "node": "ExtractLettersNode",
+          "description": "Extracts all alphabetic letters from the input text"
+        }
+      },
+      {
+        "title": "Extract Numbers",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "3293b1a0-f5a1-47f4-9662-b1acec61c051",
+          "type": "STRINGS",
+          "node": "ExtractNumbersNode",
+          "description": "Extracts all numeric digits from the input text"
+        }
+      },
+      {
+        "title": "Clean HTML Tags",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "3d16d9e5-1743-4285-950a-b16d23f2cbba",
+          "type": "STRINGS",
+          "node": "CleanHtmlTagsNode",
+          "description": "Removes all HTML tags from the\ninput text"
+        }
+      },
+      {
+        "title": "Clean Chars",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "04c030cf-d895-4358-82d2-432f446c04f0",
+          "type": "STRINGS",
+          "node": "CleanCharNode",
+          "description": "Removes unwanted or special characters\nfrom the input text."
+        }
+      },
+      {
+        "title": "Ensure UTF-8 Text",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "f93dbbd1-e491-4618-afee-67fc6e515b2a",
+          "type": "STRINGS",
+          "node": "EnsureUtf8TextNode",
+          "description": "Receives a single text input"
+        }
+      },
+      {
+        "title": "Normalize Spaces",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "0a53f276-f795-4760-83a4-75bdc57d17e6",
+          "type": "STRINGS",
+          "node": "NormalizeSpacesNode",
+          "description": "Replaces multiple consecutive spaces in\nthe input text with a single space."
+        }
+      },
+      {
+        "title": "Compress Text",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "9b6a0c5a-d9cf-406f-8e7f-af258feb6c8b",
+          "type": "STRINGS",
+          "node": "CompressTextNode",
+          "description": "Compresses a text string using GZip and returns a Base64 encoded result."
+        }
+      },
+      {
+        "title": "Decompress Text",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "606eb080-4e04-4af8-89a2-4db51b332736",
+          "type": "STRINGS",
+          "node": "DecompressTextNode",
+          "description": "Decompresses a Base64 encoded GZip string back into plain text."
+        }
+      },
+      {
+        "title": "Convert from Base64",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "51f4a581-5732-407d-9c46-80310861ff30",
+          "type": "STRINGS",
+          "node": "ConvertFromBase64Node",
+          "description": "Decodes a Base64-encoded string back into plain text."
+        }
+      },
+      {
+        "title": "Convert from Unicode",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "f3fb5654-b758-4d96-9558-90dc808c7a42",
+          "type": "STRINGS",
+          "node": "ConvertFromUnicodeNode",
+          "description": "Converts Unicode escape sequences back into regular text."
+        }
+      },
+      {
+        "title": "Convert to Base64",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "be5cf50c-7945-4283-b60f-38166865d1fc",
+          "type": "STRINGS",
+          "node": "ConvertToBase64Node",
+          "description": "Encodes the input text into its Base64 representation."
+        }
+      },
+      {
+        "title": "Convert to Unicode",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "61494c48-185c-4bbf-a52b-7b03c22613ea",
+          "type": "STRINGS",
+          "node": "ConvertToUnicodeNode",
+          "description": "Converts the input text into its Unicode escape\nsequence representation."
+        }
+      },
+      {
+        "title": "To Metaphone",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "26c438bf-4b2a-44ea-9e1b-fb234c8c76f4",
+          "type": "STRINGS",
+          "node": "ToMetaphoneNode",
+          "description": "Converts the input text to its phonetic\nMetaphone representation."
+        }
+      },
+      {
+        "title": "To Slug",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "24b15b43-8147-4fd0-91bd-c4260c1e7dc7",
+          "type": "STRINGS",
+          "node": "ToSlugNode",
+          "description": "Converts the input text into a URL-friendly\nslug by removing special characters and replacing\nspaces with hyphens."
+        }
+      },
+      {
+        "title": "Decrypt Text",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "53fa9b63-662e-44f5-90f7-34d479b475d9",
+          "type": "STRINGS",
+          "node": "DecryptTextNode",
+          "description": "Decrypts AES encrypted Base64 text using the provided password."
+        }
+      },
+      {
+        "title": "Encrypt Text",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "352bf53a-6591-4838-b543-e6d0d98e40bf",
+          "type": "STRINGS",
+          "node": "EncryptTextNode",
+          "description": "Encrypts plain text using AES with a password. Returns Base64 encoded encrypted text."
+        }
+      },
+      {
+        "title": "Get Date/Time",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "1b7cffdb-5398-48ef-8f65-2756b2b1b03c",
+          "type": "STRINGS",
+          "node": "GetDateTimeNode",
+          "description": "Returns the current date and/or\ntime formatted according to the\nspecified pattern."
+        }
+      },
+      {
+        "title": "Minutes → Seconds",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "0e533df3-5269-4935-9eee-9804e56ebfd9",
+          "type": "STRINGS",
+          "node": "MinutesToSecondsNode",
+          "description": "Converts a number of minutes into its\nequivalent in seconds."
+        }
+      },
+      {
+        "title": "Month Name To Number",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "fdbefc7a-cca2-40a5-a774-c44a0f9b2c02",
+          "type": "STRINGS",
+          "node": "MonthNameToNumberNode",
+          "description": "Converts a month name (full or abbreviated\ninto its corresponding number (1–12."
+        }
+      },
+      {
+        "title": "Get Month Size",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "9aa349b2-4064-4953-9f64-abc0783014bf",
+          "type": "STRINGS",
+          "node": "GetMonthSizeNode",
+          "description": "Returns the number of days in a given\nmonth and year"
+        }
+      },
+      {
+        "title": "Seconds → Hours",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "529f0db0-a730-4f8f-a4e9-7af4cdaa49dd",
+          "type": "STRINGS",
+          "node": "SecondsToHoursNode",
+          "description": "Converts a number of seconds into\nits equivalent in hours."
+        }
+      },
+      {
+        "title": "Capitalize",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "d19655f5-d6dd-4b10-aca6-1eb7c81c5d5a",
+          "type": "STRINGS",
+          "node": "CapitalizeNode",
+          "description": "Capitalizes the first letter of\neach word in the input text."
+        }
+      },
+      {
+        "title": "Maximize",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "aefa5895-d69e-4038-b296-3f9de7617010",
+          "type": "STRINGS",
+          "node": "MaximizeNode",
+          "description": "Converts all characters in the input\ntext to Uppercase."
+        }
+      },
+      {
+        "title": "Minimize",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "fd06e7a2-05b3-462b-873d-7221b748f962",
+          "type": "STRINGS",
+          "node": "MinimizeNode",
+          "description": "Converts all characters in the input\ntext to lowercase."
+        }
+      },
+      {
+        "title": "Trim",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "cb9b0c99-bb2e-4850-aa7a-02849f817cba",
+          "type": "STRINGS",
+          "node": "TrimNode",
+          "description": "Removes leading and trailing whitespace\nfrom the input text."
+        }
+      },
+      {
+        "title": "Explode String",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "884b60f6-3b14-4a6a-a44d-ae7f9dc241cf",
+          "type": "STRINGS",
+          "node": "ExplodeStringNode",
+          "description": "Splits the input text into a list of\nstrings using the specified separator."
+        }
+      },
+      {
+        "title": "First + Last",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "788a0114-5ad5-4c92-8788-6ee45da710f8",
+          "type": "STRINGS",
+          "node": "FirstLastStringNode",
+          "description": "Returns the first or last N characters\nof the input text."
+        }
+      },
+      {
+        "title": "Implode",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "33a243d7-ef26-4ec9-8b1b-d857405c9810",
+          "type": "STRINGS",
+          "node": "ImplodeStringNode",
+          "description": "Joins a list of strings into a single\ntext using the specified separator."
+        }
+      },
+      {
+        "title": "Join Text",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "d60fd6e1-d28b-4897-b767-1751d9d02bed",
+          "type": "STRINGS",
+          "node": "JoinTextNode",
+          "description": "Joins multiple strings into a single\ntext"
+        }
+      },
+      {
+        "title": "Remove Accents",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "3b00f72e-5953-474e-ac3d-c3d803ec5450",
+          "type": "STRINGS",
+          "node": "RemoveAccentsNode",
+          "description": "Removes diacritical marks (accents from\ncharacters in the input text."
+        }
+      },
+      {
+        "title": "Repeat String",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "5b5d8cb4-d1b0-4340-a714-900b041f117a",
+          "type": "STRINGS",
+          "node": "RepeatStringNode",
+          "description": "Repeats the input text a specified number of times."
+        }
+      },
+      {
+        "title": "Replace",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "48035f7b-5abc-4c48-9b4d-228f4dcf3041",
+          "type": "STRINGS",
+          "node": "ReplaceNode",
+          "description": "Replaces all occurrences of a specified\nsubstring with another string in the input text."
+        }
+      },
+      {
+        "title": "Reverse String",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "e33e8b25-01be-4bb2-a440-6f1950f0dd7f",
+          "type": "STRINGS",
+          "node": "ReverseStringNode",
+          "description": "Reverses the order of characters in the input text."
+        }
+      },
+      {
+        "title": "Split on Line Breaks",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "3dd9b575-8512-4668-a607-9c1e19a5a871",
+          "type": "STRINGS",
+          "node": "SplitOnLineBreaksNode",
+          "description": "Splits the input text into a list of strings using\nline breaks as separators."
+        }
+      },
+      {
+        "title": "URL Decode",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "e8a7ad46-9064-4481-a3cd-d61b00ce4fe5",
+          "type": "STRINGS",
+          "node": "UrlDecodeNode",
+          "description": "Decodes URL-encoded text back to its original\nform by unescaping special characters."
+        }
+      },
+      {
+        "title": "URL Encode",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "af2f79ca-ef64-4e69-9001-086bb6881970",
+          "type": "STRINGS",
+          "node": "UrlEncodeNode",
+          "description": "Encodes the input text for safe use in a URL\nby escaping special characters."
+        }
+      },
+      {
+        "title": "Special Character",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "f6f0e7d2-2c8a-4d91-8b35-1f8f4c3c6a91",
+          "type": "STRINGS",
+          "node": "SpecialCharacterNode",
+          "description": "Provides a special character such as @, #, $, %, &, *, !, ?, quotes, brackets and other symbols."
+        }
+      }
+    ]
+  },
+  {
+    "title": "TOOLS",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Note",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "a39d7927-93c8-42ca-984c-c1bcef032382",
+          "type": "TOOLS",
+          "node": "NotesNode",
+          "description": "Allows writing a multiline note or comment\nfor documentation purposes."
+        }
+      },
+      {
+        "title": "MySQL Strict Mode",
+        "icon": "fa-duotone fa-database",
+        "data": {
+          "id": "5f9db23d-8e93-47a6-9a24-c97b77e8e4b1",
+          "type": "TOOLS",
+          "node": "MySQLStrictModeNode",
+          "description": "Enables mysqli strict error reporting\nand exception handling."
+        }
+      },
+      {
+        "title": "PHP Error Reporting",
+        "icon": "fa-duotone fa-bug",
+        "data": {
+          "id": "7b0d2a9c-2e31-4c0c-b7a7-89f0e56a4e62",
+          "type": "TOOLS",
+          "node": "EnablePHPErrorReportingNode",
+          "description": "Enables all PHP errors,\nwarnings and startup errors."
+        }
+      },
+      {
+        "title": "Set Execution Time",
+        "icon": "fa-duotone fa-hourglass-clock",
+        "data": {
+          "id": "f84a43e1-cda0-4f65-95bb-4f72d3a6d9c5",
+          "type": "TOOLS",
+          "node": "SetExecutionTimeNode",
+          "description": "Changes the maximum execution time\nfor the generated PHP script."
+        }
+      },
+      {
+        "title": "Set Memory Limit",
+        "icon": "fa-duotone fa-memory",
+        "data": {
+          "id": "0a7f9db2-3f1e-4f94-b2b9-1f8d47d0e3a1",
+          "type": "TOOLS",
+          "node": "SetMemoryLimitNode",
+          "description": "Changes the memory limit\nfor the generated PHP script."
+        }
+      },
+      {
+        "title": "Var Dump",
+        "icon": "fa-duotone fa-bug",
+        "data": {
+          "id": "8c4a5f9f-0f1e-4df8-bf0e-7d3e3f9b1a11",
+          "type": "TOOLS",
+          "node": "VarDumpNode",
+          "description": "Displays variables using PHP var_dump() inside a PRE block."
+        }
+      },
+      {
+        "title": "No Render",
+        "icon": "fa-duotone fa-eye-slash",
+        "data": {
+          "id": "9d3f4c71-6b0e-4f52-a9a5-2c1e8f7d4b63",
+          "type": "TOOLS",
+          "node": "NoRenderNode",
+          "description": "Disables HTML rendering and startup output\nfor the generated script."
+        }
+      },
+      {
+        "title": "Flow Junction",
+        "icon": "fa-duotone fa-code-merge",
+        "data": {
+          "id": "f4b7e2a1-8c39-4c7a-9d2f-5e8b1a6c3d47",
+          "type": "LOGIC",
+          "node": "FlowJunctionNode",
+          "description": "Visual execution junction.\nMultiple execution paths can converge into a single flow."
+        }
+      },
+      {
+        "title": "Execution Time",
+        "icon": "fa-duotone fa-stopwatch",
+        "data": {
+          "id": "1b4c7e9d-2f63-4a81-9d7e-5c3f8a1b6d24",
+          "type": "TOOLS",
+          "node": "GetExecutionTimeNode",
+          "description": "Returns the elapsed execution time since the\nflow started running.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-3'>Measures elapsed flow execution time.</div><h6>Purpose</h6><p>Returns the number of seconds that have elapsed since the flow began execution.</p><h6>Output</h6><ul><li><strong>Seconds</strong> - Elapsed execution time in seconds.</li></ul><h6>Example</h6><pre>1.2345</pre></div>"
+        }
+      },
+      {
+        "title": "Memory Usage",
+        "icon": "fa-duotone fa-memory",
+        "data": {
+          "id": "7d3a8f1e-5c24-4b79-92d1-8e6f3c4a1b57",
+          "type": "TOOLS",
+          "node": "GetMemoryUsageNode",
+          "description": "Returns the current amount of memory being used\nby the executing flow.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-3'>Reports current memory consumption.</div><h6>Purpose</h6><p>Returns the amount of memory currently allocated by the flow process.</p><h6>Output</h6><ul><li><strong>Bytes</strong> - Memory usage in bytes.</li></ul><h6>Example</h6><pre>5242880</pre></div>"
+        }
+      }
+    ]
+  },
+  {
+    "title": "BUILD_CONDITIONS",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "OR",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "ddbffb97-0c15-460c-94bc-72f574a3b531",
+          "type": "BUILD_CONDITIONS",
+          "node": "OrNode",
+          "description": "Performs a logical OR operation between two boolean inputs.\nReturns True if at least one of the values is True.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Combines two conditions using the logical OR operator.</div><h6>Inputs</h6><ul><li><b>Left</b> - First condition.</li><li><b>Right</b> - Second condition.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Condition text joined with OR.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Open Parenthesis",
+        "icon": "fa-duotone fa-bracket-round",
+        "data": {
+          "id": "c9c7f1b1-2c2a-4f7a-9d6f-1e1d8f5a4a01",
+          "type": "BUILD_CONDITIONS",
+          "node": "OpenParenthesisNode",
+          "description": "Adds an opening parenthesis to the beginning of a condition.\nUsed to group logical expressions.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Starts a grouped condition using an opening parenthesis.</div><h6>Input</h6><ul><li><b>Condition</b> - Condition or expression to wrap.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Expression prefixed with an opening parenthesis.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Close Parenthesis",
+        "icon": "fa-duotone fa-bracket-round-right",
+        "data": {
+          "id": "f3c5f8e7-8c4d-4e6e-a5b4-2d4f7c9a8b02",
+          "type": "BUILD_CONDITIONS",
+          "node": "CloseParenthesisNode",
+          "description": "Adds a closing parenthesis to the end of a condition.\nUsed to group logical expressions.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Ends a grouped condition using a closing parenthesis.</div><h6>Input</h6><ul><li><b>Condition</b> - Condition or expression to close.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Expression suffixed with a closing parenthesis.</li></ul></div>"
+        }
+      },
+      {
+        "title": "AND",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "c027606b-8d4d-4499-8801-2fce175bbee0",
+          "type": "BUILD_CONDITIONS",
+          "node": "AndNode",
+          "description": "Performs a logical AND operation between two boolean inputs.\nReturns True only if both values are True.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Combines two conditions using the logical AND operator.</div><h6>Inputs</h6><ul><li><b>Left</b> - First condition.</li><li><b>Right</b> - Second condition.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Condition text joined with AND.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Compare Variables",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "9f5a5d2d-4d5a-4b58-a7e8-2f73d0a4f4b1",
+          "type": "BUILD_CONDITIONS",
+          "node": "CompareVariablesNode",
+          "description": "Compares two variables using a selected operator.\nReturns a condition string for logical expressions.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Compares two variables and builds a condition expression.</div><h6>Settings</h6><ul><li><b>Left Variable</b> - First variable to compare.</li><li><b>Condition</b> - Comparison operator.</li><li><b>Right Variable</b> - Second variable to compare.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Generated condition expression.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Compare Variable Value",
+        "icon": "fa-duotone fa-code-compare",
+        "data": {
+          "id": "1a2c7a4e-2c4c-4e9e-8d31-f4d2a3c7e5b9",
+          "type": "BUILD_CONDITIONS",
+          "node": "CompareVariableValueNode",
+          "description": "Compares a variable with a fixed value using a selected operator.\nReturns a condition string for logical expressions.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Compares a variable against a fixed value and builds a condition expression.</div><h6>Settings</h6><ul><li><b>Variable</b> - Variable to compare.</li><li><b>Condition</b> - Comparison operator.</li><li><b>Value</b> - Value used in the comparison.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Generated condition expression.</li></ul></div>"
+        }
+      },
+      {
+        "title": "NOT",
+        "icon": "fa-duotone fa-ban",
+        "data": {
+          "id": "3c97dc3f-f26e-4c57-a1d4-1a2c4b8d8d11",
+          "type": "BUILD_CONDITIONS",
+          "node": "NotNode",
+          "description": "Negates a condition.\nReturns True when the input condition is False.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Negates a condition using the logical NOT operator.</div><h6>Input</h6><ul><li><b>Condition</b> - Condition or expression to negate.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Condition prefixed with NOT.</li></ul></div>"
+        }
+      },
+      {
+        "title": "Condition To String",
+        "icon": "fa-duotone fa-code",
+        "data": {
+          "id": "7f2c2e91-bbc4-4d4e-9d0c-f6d0db7d6c8a",
+          "type": "BUILD_CONDITIONS",
+          "node": "ConditionToStringNode",
+          "description": "Converts a condition into a plain text string.\nUseful for debugging and visualization.",
+          "help": "<div class='container-fluid text-start'><div class='alert alert-info mb-2'>Converts a built condition into plain text.</div><h6>Input</h6><ul><li><b>Condition</b> - Condition expression.</li></ul><h6>Output</h6><ul><li><b>Result</b> - Condition represented as a text string.</li></ul></div>"
+        }
+      }
+    ]
+  },
+  {
+    "title": "VARIABLES",
+    "folder": true,
+    "expanded": false,
+    "children": [
+      {
+        "title": "Variable",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "1e6da09f-6458-4c73-a955-0aea0f5f0578",
+          "type": "VARIABLES",
+          "node": "VariableNode",
+          "description": "Stores a named value that can be used and reused across\nmultiple nodes. Useful for setting constants"
+        }
+      },
+      {
+        "title": "Variable Access",
+        "icon": "fa-duotone fa-circle",
+        "data": {
+          "id": "cbb4e6d4-f2a0-4f3e-bef8-7e0c2f8f2d31",
+          "type": "VARIABLES",
+          "node": "VariableAccessNode",
+          "description": "Reads or updates an existing variable.\nIf Value input is connected it performs a SET,\notherwise it performs a GET operation."
+        }
+      }
+    ]
+  }
+]

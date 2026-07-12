@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>DB Designer | Viktr DevTools</title>
+
+    <link href="/assets/vendor/bs5/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/assets/vendor/select2/select2.min.css" rel="stylesheet">
+    <link href="/assets/vendor/select2/select2-bootstrap.min.css" rel="stylesheet">
+    <link href="/assets/vendor/summernote/summernote-bs5.min.css" rel="stylesheet">
+    <link href="/assets/vendor/fancytree/ui.fancytree.min.css" rel="stylesheet">
+    <link href="/assets/vendor/fontawesome/css/all.min.css" rel="stylesheet">
+    <link href="/assets/css/style.css" rel="stylesheet">
+    <link href="/assets/programs/dbdesigner/css/style.css" rel="stylesheet">    
+  </head>
+
+  <body>
+    <header class="app-header"></header>
+    <nav class="app-tabs"></nav>
+
+    <main class="app-editor p-0">
+
+      <div id="dbdesigner">
+
+        <div id="top-toolbar">
+
+          <button class="toolbar-button" id="btnNewProject" title="New">
+            <i class="fa-duotone fa-file"></i>
+          </button>
+
+          <div class="toolbar-separator"></div>
+
+          <button class="toolbar-button" id="btnSaveProject" title="Save">
+            <i class="fa-duotone fa-floppy-disk"></i>
+          </button>
+
+          <button class="toolbar-button" id="btnLoadProject" title="Open">
+            <i class="fa-duotone fa-folder"></i>
+          </button>
+
+          <!--div class="toolbar-separator"></div>
+
+          <button class="toolbar-button" id="btnUndo" title="Undo">
+            <i class="fa-duotone fa-rotate-left"></i>
+          </button>
+
+          <button class="toolbar-button" id="btnRedo" title="Redo">
+            <i class="fa-duotone fa-rotate-right"></i>
+          </button-->
+
+          <div class="toolbar-separator"></div>
+
+          <button class="toolbar-button" id="btnCut" title="Cut">
+            <i class="fa-duotone fa-scissors"></i>
+          </button>
+
+          <button class="toolbar-button" id="btnCopy" title="Copy">
+            <i class="fa-regular fa-copy"></i>
+          </button>
+
+          <button class="toolbar-button" id="btnPaste" title="Paste">
+            <i class="fa-regular fa-clipboard"></i>
+          </button>
+
+          <button class="toolbar-button" id="btnDuplicate" title="Duplicate">
+            <i class="fa-duotone fa-clone"></i>
+          </button>
+
+          <div class="toolbar-separator"></div>
+
+          <button class="toolbar-button" id="btnSelectAll" title="Select All">
+            <i class="fa-duotone fa-check-double"></i>
+          </button>
+
+          <button class="toolbar-button" id="btnInvertSelection" title="Invert Selection">
+            <i class="fa-regular fa-square-check"></i>
+          </button>
+
+          <div class="toolbar-separator"></div>
+
+          <button class="toolbar-button" id="btnCreateTable" title="SQL CREATE To Table">
+            <i class="fa-duotone fa-file-import"></i>
+          </button>
+
+          <button class="toolbar-button" id="btnDatabaseSettings" title="Database Settings">
+            <i class="fa-duotone fa-database"></i>
+          </button>
+
+          <button class="toolbar-button" id="btnReverseEngineering" title="Reverse Engineering">
+            <i class="fa-duotone fa-code-branch"></i>
+          </button>
+
+          <button class="toolbar-button" id="btnSyncDatabase" title="Sync Database">
+            <i class="fa-duotone fa-arrows-rotate"></i>
+          </button>
+
+          <div class="toolbar-separator"></div>
+
+          <div class="toolbar-dropdown">
+            <button class="toolbar-button" id="btnExport" title="Export">
+              <i class="fa-duotone fa-file-export"></i>
+            </button>
+
+            <div class="toolbar-menu">
+              <div data-action="export_graph"><i class="fa-duotone fa-file-export"></i> Export Graph</div>
+              <div data-action="html_report"><i class="fa-duotone fa-file-html"></i> HTML Report</div>
+              <div data-action="generate_ddl"><i class="fa-duotone fa-database"></i> Generate DB DDL</div>
+            </div>
+          </div>
+
+          <div class="toolbar-search">
+            <i class="fa-duotone fa-magnifying-glass"></i>
+            <input type="text" id="txtSearch">
+          </div>
+        </div>
+
+        <div id="workspace">
+          <div id="left-toolbar">
+            <button class="tool-button" id="btnAlignGrid" title="Align To Grid">
+              <i class="fa-duotone fa-border-all"></i>
+            </button>
+
+            <button class="tool-button" id="btnAutoSpace" title="Auto Space">
+              <i class="fa-duotone fa-up-down-left-right"></i>
+            </button>
+
+            <button class="tool-button" id="btnOrganizeModel" title="Organize Model">
+              <i class="fa-duotone fa-wand-magic-sparkles"></i>
+            </button>
+          </div>
+
+          <div id="viewport-container">
+            <svg id="relations"></svg>
+            <div id="viewport">
+              <div id="tables-layer"></div>
+            </div>
+            <div id="selection-box"></div>
+          </div>
+
+          <div id="right-panel">
+            <div class="tabs-header">
+              <button class="tab-button active" data-tab="tables"><i class="fa-duotone fa-table"></i> Tables</button>
+              <button class="tab-button" data-tab="zones"><i class="fa-duotone fa-ruler-combined"></i> Zones</button>
+            </div>
+
+            <div class="tab-content active" id="tables-tab">
+              <div class="tab-toolbar">
+                <button id="btnAddTable"><i class="fa-duotone fa-plus"></i></button>                
+              </div>
+
+              <div id="tablesList"></div>
+            </div>
+
+            <div class="tab-content" id="zones-tab">
+              <div class="tab-toolbar">
+                <button id="btnAddZone"><i class="fa-duotone fa-plus"></i></button>
+                <button id="btnDeleteZone"><i class="fa-duotone fa-minus"></i></button>
+              </div>
+
+              <div id="zonesList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="app-footer d-flex align-items-center px-3"></footer>
+
+    <div id="tableEditorModal" class="db-modal">
+      <div class="db-modal-window">
+        <div class="db-modal-header">
+          <span id="tableEditorTitle">New Table</span>
+
+          <div class="db-modal-buttons">
+            <button id="btnSaveTable"><i class="fa-solid fa-floppy-disk"></i></button>
+            <button id="btnCancelTable"><i class="fa-solid fa-xmark"></i></button>
+          </div>
+        </div>
+
+        <div class="db-modal-toolbar">
+          <div class="db-form-group">
+            <label>Template</label>
+            <select id="tableTemplate">
+              <option value="">Select a Template</option>
+              <option value="entities">Entities</option>
+              <option value="entity_used_pages">Entity Used Pages</option>
+              <option value="parent_menu">Parent Menu</option>
+              <option value="child_menu">Child Menu</option>
+              <option value="security_profile">Security Profile</option>
+              <option value="security_rules">Security Rules</option>
+              <option value="generic_log">Generic Log</option>
+            </select>
+          </div>
+
+          <div class="db-form-group">
+            <label>Table Name</label>
+            <input id="tableName" type="text" value="new_table">
+          </div>
+
+          <div class="db-form-group small">
+            <label>AI</label>
+            <input id="autoIncrement" value="1" type="number" min="1">
+          </div>
+
+          <div class="db-form-group">
+            <label>Charset</label>
+            <select id="tableCharset"></select>
+          </div>
+
+          <div class="db-form-group">
+            <label>Collation</label>
+            <select id="tableCollation"></select>
+          </div>
+
+          <div class="db-form-group">
+            <label>Engine</label>
+            <select id="tableEngine">
+              <option value="InnoDB">InnoDB</option>
+              <option value="MyISAM">MYISAM</option>
+              <option value="HEAP">HEAP</option>
+              <option value="BDB">BDB</option>
+              <option value="ISAM">ISAM</option>
+              <option value="MERGE">MERGE</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="db-editor-body">
+          <div class="db-tabs-left">
+            <button class="active" data-tab="structure">Structure</button>
+            <button data-tab="data">Data</button>
+            <button data-tab="comments">Comments</button>
+          </div>
+
+          <div class="db-tab-content">
+            <div id="tabStructure" class="tab-page active">
+              <div class="fields-container">
+                <div class="fields-grid">
+                  <table id="fieldsTable">
+                    <thead>
+                      <tr>
+                        <th>Name</th>
+                        <th>Type</th>
+                        <th>Length</th>
+                        <th>NN</th>
+                        <th>AI</th>
+                        <th>PK</th>
+                        <th>Default</th>
+                        <th>Comment</th>
+                      </tr>
+                    </thead>
+
+                    <tbody></tbody>
+                  </table>
+                </div>
+
+                <div class="fields-tools">
+                  <button id="btnAddField"><i class="fa-solid fa-plus"></i></button>
+                  <button id="btnDeleteField"><i class="fa-solid fa-minus"></i></button>
+                  <button id="btnFieldUp"><i class="fa-solid fa-arrow-up"></i></button>
+                  <button id="btnFieldDown"><i class="fa-solid fa-arrow-down"></i></button>
+                  <button id="btnPrimaryKey"><i class="fa-solid fa-key"></i></button>
+                </div>
+              </div>
+
+              <div class="indexes-container">
+
+                <div class="indexes-content">
+                  <div class="indexes-list">
+                    <table id="indexesTable">
+                      <thead>
+                        <tr>
+                          <th>Index</th>
+                          <th>Index Type</th>
+                        </tr>
+                      </thead>
+                      <tbody></tbody>
+                    </table>
+                  </div>
+
+                  <div class="indexes-tools">
+                    <button id="btnAddFieldToIndex"><i class="fa-solid fa-file-plus"></i></button>
+                    <button id="btnAddIndex"><i class="fa-solid fa-plus"></i></button>
+                    <button id="btnDeleteIndex"><i class="fa-solid fa-minus"></i></button>
+                    <button id="btnClearIndexFields"><i class="fa-solid fa-trash"></i></button>
+                  </div>
+
+                  <div class="index-fields">
+                    <table id="indexFieldsTable">
+                      <thead>
+                        <tr>
+                          <th>Fields</th>
+                        </tr>
+                      </thead>
+                      <tbody></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="tabData" class="tab-page">
+              <div class="data-container">
+                <div class="data-grid">
+                  <table id="dataTable">
+                    <thead></thead>
+                    <tbody></tbody>
+                  </table>
+                </div>
+
+                <div class="data-tools">
+                  <button id="btnAddRecord"><i class="fa-solid fa-plus"></i></button>
+                  <button id="btnDeleteRecord"><i class="fa-solid fa-minus"></i></button>
+                  <button id="btnClearRecords"><i class="fa-solid fa-trash"></i></button>
+                </div>
+              </div>
+            </div>
+
+            <div id="tabComments" class="tab-page">
+              <textarea id="tableComment" placeholder="Table comments..."></textarea>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="tableContextMenu" class="db-context-menu"></div>
+
+    <script src="/assets/vendor/jquery/jquery.min.js"></script>
+    <script src="/assets/vendor/popper/popper.min.js"></script>
+    <script src="/assets/vendor/bs5/js/bootstrap.bundle.min.js"></script>
+    <script src="/assets/vendor/swal/sweetalert2.all.min.js"></script>
+    <script src="/assets/vendor/select2/select2.min.js"></script>
+    <script src="/assets/vendor/summernote/summernote-bs5.min.js"></script>
+    <script src="/assets/vendor/html2image/html-to-image.js"></script>
+    <script src="/assets/vendor/dom_purify/purify.min.js"></script>
+    <script src="/assets/vendor/fancytree/jquery.fancytree-all-deps.min.js"></script>
+    <script src="/assets/vendor/ace/ace.js"></script>
+
+    <script src="/assets/js/core.js" data-tab="db-designer"></script>
+
+    <script src="/assets/programs/dbdesigner/js/01.globals.js"></script>
+    <script src="/assets/programs/dbdesigner/js/02.viewport.js"></script>
+    <script src="/assets/programs/dbdesigner/js/03.tables_selection.js"></script>
+    <script src="/assets/programs/dbdesigner/js/04.tabs.js"></script>
+    <script src="/assets/programs/dbdesigner/js/05.keyboard_events.js"></script>
+    <script src="/assets/programs/dbdesigner/js/06.tables_ui.js"></script>
+    <script src="/assets/programs/dbdesigner/js/07.tables_menu.js"></script>
+    <script src="/assets/programs/dbdesigner/js/08.form_modal.js"></script>
+    <script src="/assets/programs/dbdesigner/js/09.report.js"></script>
+    <script src="/assets/programs/dbdesigner/js/10.zone_man.js"></script>
+    <script src="/assets/programs/dbdesigner/js/11.toolbars.js"></script>
+    <script src="/assets/programs/dbdesigner/js/12.mouse_events.js"></script>
+  </body>
+</html>

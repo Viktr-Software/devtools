@@ -1,0 +1,36 @@
+DirectoryIndex index.html
+
+Options +FollowSymLinks
+Options +Indexes
+
+IndexOptions FancyIndexing NameWidth=* DescriptionWidth=* SuppressHTMLPreamble
+IndexIgnore .htaccess */.??* *~ *# */HEADER* */README*
+
+# Opcional: estilo básico da listagem (útil se fores ler via fetch)
+AddDescription "Network Icon" *.png
+AddDescription "Network Icon" *.webp
+AddDescription "Network Icon" *.jpg
+AddDescription "Network Icon" *.jpeg
+
+php_value upload_max_filesize 50M
+php_value post_max_size 50M
+php_value max_file_uploads 20
+
+RewriteEngine On
+RewriteBase /
+
+ErrorDocument 404 /error_404.html
+
+RewriteRule ^$                          index.html							          [L]
+RewriteRule ^home$                      index.html							          [L]
+
+RewriteRule ^dbdesigner$                programs/dbdesigner.html          [L]
+RewriteRule ^flow$                      programs/flow.html                [L]
+RewriteRule ^mind-charts$               programs/mind-charts.html         [L]
+RewriteRule ^file-explorer$             programs/explorer.html            [L]
+RewriteRule ^documentation$             programs/docs.html                [L]
+RewriteRule ^about$                     programs/about.html               [L]
+RewriteRule ^contacts$                  programs/contacts.html            [L]
+RewriteRule ^ide$                       programs/ide.html                 [L]
+RewriteRule ^css-tools$                 programs/css_tools.html           [L]
+RewriteRule ^js-tools$                  programs/js_tools.html            [L]

@@ -1,0 +1,2 @@
+[24-Jun-2026 19:45:04 UTC] PHP Warning:  file_put_contents(/home/silverga/viktr-devtools.com/api/viktr/flow/compiler/flow_run.php): Failed to open stream: No such file or directory in /home/silverga/viktr-devtools.com/assets/programs/flow/php/compiler/compile.php on line 60
+[24-Jun-2026 19:45:04 UTC] PHP Warning:  chmod(): No such file or directory in /home/silverga/viktr-devtools.com/assets/programs/flow/php/compiler/compile.php on line 62

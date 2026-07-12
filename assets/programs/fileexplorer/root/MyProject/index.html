@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8">
+    <title>Explorer Test Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/explorer-random-style.css">
+    <style>
+      .inline-test-box {
+        margin: 18px;
+        padding: 14px;
+        background: rgba(255,255,255,.04);
+        border: 1px dashed rgba(255,255,255,.18);
+        border-radius: 10px;
+      }
+      .fake-toolbar-spacer {
+        flex: 1;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="explorer-app">
+
+      <header class="explorer-toolbar">
+        <button type="button" data-action="refresh">Refresh</button>
+        <button type="button" data-action="new-file">New File</button>
+        <button type="button" data-action="upload">Upload</button>
+        <button type="button" data-action="delete">Delete</button>
+        <span class="fake-toolbar-spacer"></span>
+        <span class="badge blue">Version 1.0.3</span>
+        <span class="badge">Total 28.8 KB</span>
+      </header>
+
+      <aside class="explorer-sidebar">
+
+        <div class="inline-test-box">
+          <strong>Folders</strong>
+        </div>
+
+        <div class="tree-node folder selected" data-folder="assets">
+          <span>assets</span>
+          <span class="badge">12</span>
+        </div>
+
+        <div class="tree-node folder" data-folder="scripts">
+          <span>scripts</span>
+          <span class="badge">5</span>
+        </div>
+
+        <div class="tree-node folder loading" data-folder="styles">
+          <span>styles</span>
+          <span class="badge">3</span>
+        </div>
+
+        <div class="tree-node folder ghost" data-folder="ghost-folder">
+          <span>ghost-folder</span>
+          <span class="badge">0</span>
+        </div>
+
+        <div class="inline-test-box">
+          <strong>Files</strong>
+        </div>
+
+        <div class="tree-node file active" data-file="explorer-test-utils.js">
+          <span>explorer-test-utils.js</span>
+        </div>
+
+        <div class="tree-node file" data-file="explorer-random-preview.js">
+          <span>explorer-random-preview.js</span>
+        </div>
+
+        <div class="tree-node file" data-file="explorer-random-style.css">
+          <span>explorer-random-style.css</span>
+        </div>
+
+        <div class="tree-node file" data-file="index.html">
+          <span>index.html</span>
+        </div>
+
+      </aside>
+
+      <main class="explorer-main">
+
+        <div class="file-grid">
+
+          <div class="file-card folder selected" data-open-folder="assets">
+            <span class="icon"></span>
+            <span class="name">assets</span>
+            <span class="meta">12 items</span>
+          </div>
+
+          <div class="file-card folder" data-open-folder="scripts">
+            <span class="icon"></span>
+            <span class="name">scripts</span>
+            <span class="meta">5 items</span>
+          </div>
+
+          <div class="file-card folder new" data-open-folder="styles">
+            <span class="icon"></span>
+            <span class="name">styles</span>
+            <span class="meta">3 items</span>
+          </div>
+
+          <div class="file-card file js" data-open-file="explorer-test-utils.js">
+            <span class="icon"></span>
+            <span class="name">explorer-test-utils.js</span>
+            <span class="meta">8.2 KB</span>
+          </div>
+
+          <div class="file-card file js selected" data-open-file="explorer-random-preview.js">
+            <span class="icon"></span>
+            <span class="name">explorer-random-preview.js</span>
+            <span class="meta">6.5 KB</span>
+          </div>
+
+          <div class="file-card file css" data-open-file="explorer-random-style.css">
+            <span class="icon"></span>
+            <span class="name">explorer-random-style.css</span>
+            <span class="meta">9.1 KB</span>
+          </div>
+
+          <div class="file-card file html" data-open-file="index.html">
+            <span class="icon"></span>
+            <span class="name">index.html</span>
+            <span class="meta">4.9 KB</span>
+          </div>
+
+          <div class="file-card file" data-open-file="readme.md">
+            <span class="icon"></span>
+            <span class="name">readme.md</span>
+            <span class="meta">900 B</span>
+          </div>
+
+          <div class="file-card file" data-open-file="very-long-file-name-to-test-wrapping-and-preview-behaviour.txt">
+            <span class="icon"></span>
+            <span class="name">very-long-file-name-to-test-wrapping-and-preview-behaviour.txt</span>
+            <span class="meta">2.1 KB</span>
+          </div>
+
+        </div>
+
+        <div class="drop-zone">
+          Drop files here, allegedly
+        </div>
+
+      </main>
+
+      <section class="explorer-preview" data-random-preview>
+
+        <div class="preview-header">
+          <div class="preview-title">explorer-random-preview.js</div>
+          <div class="preview-path">/root/demo/scripts/explorer-random-preview.js</div>
+        </div>
+
+        <div class="preview-body">
+          <pre>"use strict";
+
+class DemoPreview {
+
+  constructor(name) {
+    this.name = name;
+    this.createdAt = new Date();
+    this.items = [];
+  }
+
+  addItem(title, type = "file") {
+    this.items.push({
+      id: crypto.randomUUID(),
+      title: title,
+      type: type,
+      selected: false
+    });
+  }
+
+  render() {
+    return this.items.map((item, index) => {
+      return `${index + 1}. ${item.title} [${item.type}]`;
+    }).join("\n");
+  }
+}
+
+const preview = new DemoPreview("Explorer Preview");
+
+preview.addItem("index.html", "html");
+preview.addItem("explorer-test-utils.js", "js");
+preview.addItem("explorer-random-style.css", "css");
+
+console.log(preview.render());
+
+// Linhas extra para testar scroll
+// 01 - fake content
+// 02 - fake content
+// 03 - fake content
+// 04 - fake content
+// 05 - fake content
+// 06 - fake content
+// 07 - fake content
+// 08 - fake content
+// 09 - fake content
+// 10 - fake content
+// 11 - fake content
+// 12 - fake content
+// 13 - fake content
+// 14 - fake content
+// 15 - fake content
+// 16 - fake content
+// 17 - fake content
+// 18 - fake content
+// 19 - fake content
+// 20 - fake content</pre>
+        </div>
+
+        <div class="preview-footer">
+          Preview generated at 09:42:13
+        </div>
+
+      </section>
+
+      <footer class="explorer-statusbar">
+        <span>Ready</span>
+        <span>4 folders, 6 files</span>
+      </footer>
+
+    </div>
+
+    <div class="context-menu" style="left: 40px; top: 120px; display: none;">
+      <button type="button">Open</button>
+      <button type="button">Rename</button>
+      <button type="button">Copy path</button>
+      <button type="button" class="danger">Delete</button>
+    </div>
+
+    <script src="js/explorer-test-utils.js"></script>
+    <script src="js/explorer-random-preview.js"></script>
+    <script>
+      document.querySelectorAll(".file-card, .tree-node").forEach(item => {
+        item.addEventListener("click", () => {
+          document.querySelectorAll(".file-card.selected, .tree-node.selected, .tree-node.active").forEach(x => x.classList.remove("selected", "active"));
+          item.classList.add(item.classList.contains("tree-node") ? "active" : "selected");
+        });
+      });
+
+      document.querySelectorAll("[data-action]").forEach(button => {
+        button.addEventListener("click", () => {
+          const status = document.querySelector(".explorer-statusbar span");
+          status.textContent = "Action: " + button.dataset.action + " at " + new Date().toLocaleTimeString();
+        });
+      });
+    </script>
+
+  </body>
+</html>

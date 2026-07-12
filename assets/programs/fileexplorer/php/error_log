@@ -1,0 +1,25 @@
+[26-Jun-2026 06:04:25 UTC] PHP Warning:  require_once(/home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/../../../config.php): Failed to open stream: No such file or directory in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php on line 5
+[26-Jun-2026 06:04:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/../../../config.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php on line 5
+[26-Jun-2026 06:06:12 UTC] PHP Warning:  require_once(/home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/../../../config.php): Failed to open stream: No such file or directory in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php on line 5
+[26-Jun-2026 06:06:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/../../../config.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php on line 5
+[26-Jun-2026 06:06:18 UTC] PHP Warning:  require_once(/home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/../../../config.php): Failed to open stream: No such file or directory in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php on line 5
+[26-Jun-2026 06:06:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/../../../config.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php on line 5
+[26-Jun-2026 06:07:33 UTC] PHP Warning:  require_once(/home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/../../../config.php): Failed to open stream: No such file or directory in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php on line 5
+[26-Jun-2026 06:07:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/../../../config.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php on line 5
+[26-Jun-2026 06:08:18 UTC] PHP Warning:  require_once(/home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/../../../config.php): Failed to open stream: No such file or directory in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php on line 5
+[26-Jun-2026 06:08:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/../../../config.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/silverga/viktr-devtools.com/assets/programs/fileexplorer/php/list_directory.php on line 5

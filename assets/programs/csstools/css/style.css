@@ -1,0 +1,273 @@
+html,body{
+  width:100%;
+  height:100%;
+  margin:0;
+  overflow:hidden;
+}
+
+body{
+  display:flex;
+  flex-direction:column;
+  background:#101114;
+  color:#f2f2f2;
+}
+
+.app-header,.app-tabs,.app-footer{
+  flex:0 0 auto;
+}
+
+.app-editor{
+  flex:1 1 auto;
+  min-height:0;
+  overflow:hidden;
+}
+
+#cssTools{
+  width:100%;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  background:#111318;
+}
+
+#cssToolsToolbar{
+  height:46px;
+  flex:0 0 46px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:0 10px;
+  background:#191c22;
+  border-bottom:1px solid #2b2f38;
+  user-select:none;
+}
+
+.css-tools-mode{
+  display:flex;
+  align-items:center;
+  gap:4px;
+  padding:3px;
+  background:#111318;
+  border:1px solid #303540;
+  border-radius:6px;
+}
+
+.css-tools-mode-button{
+  height:30px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  padding:0 12px;
+  border:0;
+  border-radius:4px;
+  background:transparent;
+  color:#aeb5c2;
+  font-size:12px;
+  font-weight:600;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:background .15s ease,color .15s ease;
+}
+
+.css-tools-mode-button:hover
+
+.css-tools-mode-button.selected{
+  background:#3b82f6!important;
+  color:#fff!important;
+  box-shadow:0 0 0 1px rgba(255,255,255,.08),0 2px 6px rgba(0,0,0,.35);
+}
+
+.css-tools-mode-button.selected i{
+  color:#fff!important;
+}
+
+.css-tools-mode-button:not(.selected):hover{
+  background:#252a33;
+  color:#fff;
+}
+
+.css-tools-mode-button i{
+  font-size:13px;
+}
+
+.css-tools-toolbar-separator{
+  width:1px;
+  height:24px;
+  margin:0 4px;
+  background:#343944;
+}
+
+.css-tools-toolbar-button{
+  height:32px;
+  min-width:34px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  padding:0 10px;
+  border:1px solid transparent;
+  border-radius:5px;
+  background:transparent;
+  color:#b6bdc9;
+  font-size:12px;
+  font-weight:600;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:background .15s ease,border-color .15s ease,color .15s ease;
+}
+
+.css-tools-toolbar-button:hover
+
+.css-tools-toolbar-button.primary{
+  background:#2f6feb;
+  border-color:#3979f5;
+  color:#fff;
+}
+
+.css-tools-toolbar-button.primary:hover
+
+.css-tools-toolbar-button i{
+  font-size:14px;
+}
+
+.css-tools-toolbar-info{
+  margin-left:auto;
+  display:flex;
+  align-items:center;
+  height:100%;
+  padding-left:12px;
+  color:#89919f;
+  font-size:12px;
+}
+
+#cssToolsWorkspace{
+  flex:1 1 auto;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+  position:relative;
+  background:#0f1115;
+}
+
+.css-tools-editor-header{
+  height:36px;
+  flex:0 0 36px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 12px;
+  background:#16191f;
+  border-bottom:1px solid #282d36;
+  color:#bfc5cf;
+  user-select:none;
+}
+
+.css-tools-editor-title{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:12px;
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:.35px;
+}
+
+.css-tools-editor-title i{
+  color:#6ea8fe;
+  font-size:13px;
+}
+
+.css-tools-editor-stats{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  color:#777f8d;
+  font-size:11px;
+}
+
+#cssEditor{
+  flex:1 1 auto;
+  min-height:0;
+  width:100%;
+  height:100%;
+  font-size:14px;
+}
+
+#cssEditor .ace_gutter{
+  background:#14171c;
+  color:#606875;
+  border-right:1px solid #272b33;
+}
+
+#cssEditor .ace_gutter-active-line{
+  background:#1d2128;
+}
+
+#cssEditor .ace_marker-layer .ace_active-line{
+  background:rgba(255,255,255,.035);
+}
+
+#cssEditor .ace_cursor{
+  color:#fff;
+}
+
+#cssEditor .ace_scrollbar-v,#cssEditor .ace_scrollbar-h{
+  scrollbar-color:#444b58 #171a20;
+  scrollbar-width:thin;
+}
+
+#cssEditor .ace_scrollbar-v::-webkit-scrollbar,#cssEditor .ace_scrollbar-h::-webkit-scrollbar{
+  width:10px;
+  height:10px;
+}
+
+#cssEditor .ace_scrollbar-v::-webkit-scrollbar-track,#cssEditor .ace_scrollbar-h::-webkit-scrollbar-track{
+  background:#171a20;
+}
+
+#cssEditor .ace_scrollbar-v::-webkit-scrollbar-thumb,#cssEditor .ace_scrollbar-h::-webkit-scrollbar-thumb{
+  background:#444b58;
+  border-radius:8px;
+  border:2px solid #171a20;
+}
+
+@media(max-width:700px){
+  #cssToolsToolbar{
+    overflow-x:auto;
+  }
+
+  .css-tools-mode-button span,.css-tools-toolbar-button span{
+    display:none;
+  }
+
+  .css-tools-mode-button{
+    width:32px;
+    padding:0;
+  }
+
+  .css-tools-toolbar-button{
+    padding:0;
+  }
+
+  .css-tools-toolbar-info{
+    display:none;
+  }
+
+  .css-tools-editor-stats{
+    gap:8px;
+  }
+}
+
+#cssToolsMode .css-tools-mode-button.selected{
+  background:#3b82f6!important;
+  background-color:#3b82f6!important;
+  color:#fff!important;
+  border-color:#3b82f6!important;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 2px 5px rgba(0,0,0,.35)!important;
+}
+
+#cssToolsMode .css-tools-mode-button.selected i,
+#cssToolsMode .css-tools-mode-button.selected span{
+  color:#fff!important;
+}

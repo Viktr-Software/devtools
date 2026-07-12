@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>JavaScript Organizer | Viktr DevTools</title>
+
+    <link href="/assets/vendor/bs5/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/assets/vendor/fontawesome/css/all.min.css" rel="stylesheet">
+    <link href="/assets/css/style.css" rel="stylesheet">
+    <link href="/assets/programs/jstools/css/style.css" rel="stylesheet">
+  </head>
+
+  <body>
+    <header class="app-header"></header>
+    <nav class="app-tabs"></nav>
+
+    <main class="app-editor p-0">
+
+      <div id="jsTools">
+
+        <div id="jsToolsToolbar">
+
+          <div class="js-tools-title">
+            <i class="fa-duotone fa-code"></i>
+            <span>JavaScript Organizer</span>
+          </div>
+
+          <div class="js-tools-toolbar-separator"></div>
+
+          <button class="js-tools-toolbar-button primary" id="btnRun" type="button" title="Organize JavaScript">
+            <i class="fa-duotone fa-play"></i>
+            <span>Run</span>
+          </button>
+
+          <div class="js-tools-toolbar-separator"></div>
+
+          <button class="js-tools-toolbar-button" id="btnCopy" type="button" title="Copy">
+            <i class="fa-regular fa-copy"></i>
+          </button>
+
+          <button class="js-tools-toolbar-button" id="btnClear" type="button" title="Clear">
+            <i class="fa-duotone fa-trash"></i>
+          </button>
+
+          <div class="js-tools-toolbar-separator"></div>
+
+          <button class="js-tools-toolbar-button" id="btnShowOrder" type="button" title="Show organization order">
+            <i class="fa-duotone fa-list-ol"></i>
+            <span>Order</span>
+          </button>
+
+          <div class="js-tools-toolbar-separator"></div>
+
+          <button class="js-tools-toolbar-button" id="btnReport" type="button" title="JavaScript Report">
+            <i class="fa-duotone fa-chart-simple"></i>
+            <span>Report</span>
+          </button>
+
+          <div class="js-tools-toolbar-info">
+            <span id="jsToolsStatus">Ready</span>
+          </div>
+
+        </div>
+
+        <div id="jsToolsWorkspace">
+
+          <div class="js-tools-editor-header">
+
+            <div class="js-tools-editor-title">
+              <i class="fa-brands fa-js"></i>
+              <span>JavaScript Editor</span>
+            </div>
+
+            <div class="js-tools-editor-stats">
+              <span id="jsToolsLines">0 lines</span>
+              <span id="jsToolsCharacters">0 characters</span>
+            </div>
+
+          </div>
+
+          <div id="jsEditor"></div>
+
+        </div>
+
+      </div>
+
+    </main>
+
+    <footer class="app-footer d-flex align-items-center px-3"></footer>
+
+    <div class="modal fade" id="jsReportModal" tabindex="-1" aria-labelledby="jsReportTitle" aria-hidden="true">
+      <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+
+          <div class="modal-header">
+            <h5 class="modal-title" id="jsReportTitle">JavaScript Report</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+
+          <div class="modal-body">
+            <div id="jsReportSummary"></div>
+            <div id="jsReportDetails"></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="organizationOrderModal" tabindex="-1" aria-labelledby="organizationOrderTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+          <div class="modal-header">
+            <h5 class="modal-title" id="organizationOrderTitle">Organization Order</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+
+          <div class="modal-body">
+
+            <ol class="js-tools-order-list">
+              <li>Imports</li>
+              <li>Constants</li>
+              <li>Variables</li>
+              <li>Classes</li>
+              <li>Async assigned functions</li>
+              <li>Assigned functions</li>
+              <li>Async function declarations</li>
+              <li>Function declarations</li>
+              <li>Delegated events</li>
+              <li>Direct document events</li>
+              <li>Window events</li>
+              <li>Remaining executable code</li>
+            </ol>
+
+            <p class="mb-0 text-secondary">
+              Items inside each group are sorted alphabetically. Executable code keeps its original order.
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <script src="/assets/vendor/jquery/jquery.min.js"></script>
+    <script src="/assets/vendor/popper/popper.min.js"></script>
+    <script src="/assets/vendor/bs5/js/bootstrap.bundle.min.js"></script>
+    <script src="/assets/vendor/swal/sweetalert2.all.min.js"></script>
+    <script src="/assets/vendor/ace/ace.js"></script>
+    <script src="/assets/vendor/ace/theme-monokai.js"></script>
+    <script src="/assets/vendor/ace/mode-html.js"></script>
+    <script src="/assets/vendor/ace/mode-css.js"></script>
+    <script src="/assets/vendor/ace/mode-javascript.js"></script>
+    <script src="/assets/vendor/ace/mode-php.js"></script>
+
+    <script src="/assets/js/core.js" data-tab="js-tools"></script>
+    <script src="/assets/programs/jstools/js/jstools.js"></script>
+  </body>
+</html>
